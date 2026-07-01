@@ -1,0 +1,85 @@
+{
+  "day_night": {
+    "day": {
+      "games": 3567,
+      "home_covers": 1287,
+      "total_runs": 31413
+    },
+    "night": {
+      "games": 5899,
+      "home_covers": 2139,
+      "total_runs": 52360
+    }
+  },
+  "series_position": {
+    "game_1": {
+      "games": 3922,
+      "home_covers": 1422,
+      "total_runs": 35279
+    },
+    "game_2": {
+      "games": 3879,
+      "home_covers": 1403,
+      "total_runs": 34776
+    },
+    "game_3": {
+      "games": 3592,
+      "home_covers": 1267,
+      "total_runs": 31656
+    },
+    "game_4+": {
+      "games": 747,
+      "home_covers": 264,
+      "total_runs": 6466
+    }
+  },
+  "divisional": {
+    "divisional": {
+      "games": 4616,
+      "home_covers": 1689,
+      "total_runs": 41079
+    },
+    "div_early_meetings": {
+      "games": 1800,
+      "home_covers": 673,
+      "total_runs": 0
+    },
+    "interleague": {
+      "games": 7524,
+      "home_covers": 2667,
+      "total_runs": 67098
+    },
+    "div_late_meetings": {
+      "games": 2816,
+      "home_covers": 1016,
+      "total_runs": 0
+    }
+  },
+  "hfa_by_year": {
+    "2021": {
+      "games": 2430,
+      "home_wins": 1310,
+      "home_covers": 890
+    },
+    "2022": {
+      "games": 2422,
+      "home_wins": 1291,
+      "home_covers": 872
+    },
+    "2023": {
+      "games": 2433,
+      "home_wins": 1267,
+      "home_covers": 871
+    },
+    "2024": {
+      "games": 2428,
+      "home_wins": 1265,
+      "home_covers": 857
+    },
+    "2025": {
+      "games": 2427,
+      "home_wins": 1320,
+      "home_covers": 866
+    }
+  }
+}

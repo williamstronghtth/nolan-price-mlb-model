@@ -1,0 +1,37 @@
+{
+  "version": "V12-clean",
+  "features": [
+    "bullpen",
+    "pythag",
+    "umpire",
+    "park",
+    "fip_diff",
+    "sp_split",
+    "month",
+    "home_ops",
+    "ump_park",
+    "line_move",
+    "pythag_month"
+  ],
+  "n_features": 11,
+  "removed": [
+    "cl_home",
+    "cl_away",
+    "rest",
+    "tto"
+  ],
+  "reason": "temporal leakage + zero importance",
+  "feature_importances": {
+    "bullpen": 0.1173,
+    "pythag": 0.1382,
+    "umpire": 0.0949,
+    "park": 0.0488,
+    "fip_diff": 0.1008,
+    "sp_split": 0.0859,
+    "month": 0.0317,
+    "home_ops": 0.0618,
+    "ump_park": 0.0721,
+    "line_move": 0.103,
+    "pythag_month": 0.1458
+  }
+}

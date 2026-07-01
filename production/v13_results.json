@@ -1,0 +1,2433 @@
+{
+  "model": "V13 \u2014 Correct Spread Logic",
+  "date": "2026-03-25",
+  "description": "Complete rebuild with correct favorite/underdog spread logic",
+  "bug_fixed": "Previous models used fixed 1.5 target without tracking fav/dog side",
+  "features": [
+    "bullpen",
+    "pythag",
+    "umpire",
+    "park",
+    "fip_diff",
+    "sp_split",
+    "month",
+    "home_ops",
+    "ump_park",
+    "line_move",
+    "pythag_month"
+  ],
+  "feature_importances": {
+    "bullpen": 0.105142,
+    "pythag": 0.129983,
+    "umpire": 0.089124,
+    "park": 0.058139,
+    "fip_diff": 0.04633,
+    "sp_split": 0.0678,
+    "month": 0.043083,
+    "home_ops": 0.0796,
+    "ump_park": 0.095743,
+    "line_move": 0.145592,
+    "pythag_month": 0.139464
+  },
+  "best_threshold": 0.57,
+  "rf_params": {
+    "n_estimators": 200,
+    "max_depth": null,
+    "min_samples_leaf": 20
+  },
+  "grand_total": {
+    "bets": 1973,
+    "wins": 1191,
+    "win_rate": 0.6036,
+    "pnl_flat_100": 38.36,
+    "wagered_flat_100": 197300,
+    "roi": 0.0002
+  },
+  "per_season": {
+    "2022": {
+      "total_bets": 529,
+      "total_wins": 289,
+      "win_rate": 0.5463,
+      "total_wagered": 52900,
+      "total_pnl": -4357.21,
+      "roi": -0.0824,
+      "fav_bets": 24,
+      "fav_wins": 13,
+      "fav_wr": 0.5417,
+      "fav_pnl": 202.97,
+      "dog_bets": 505,
+      "dog_wins": 276,
+      "dog_wr": 0.5465,
+      "dog_pnl": -4560.18,
+      "monthly": {
+        "2022-04": {
+          "bets": 72,
+          "wins": 34,
+          "pnl": -1544.7733130026586,
+          "fav_bets": 0,
+          "dog_bets": 72
+        },
+        "2022-05": {
+          "bets": 92,
+          "wins": 56,
+          "pnl": 9.241009620564412,
+          "fav_bets": 4,
+          "dog_bets": 88
+        },
+        "2022-06": {
+          "bets": 87,
+          "wins": 44,
+          "pnl": -1218.1705053336223,
+          "fav_bets": 11,
+          "dog_bets": 76
+        },
+        "2022-07": {
+          "bets": 84,
+          "wins": 53,
+          "pnl": 654.3541910207007,
+          "fav_bets": 5,
+          "dog_bets": 79
+        },
+        "2022-08": {
+          "bets": 91,
+          "wins": 49,
+          "pnl": -886.3176275891368,
+          "fav_bets": 3,
+          "dog_bets": 88
+        },
+        "2022-09": {
+          "bets": 88,
+          "wins": 43,
+          "pnl": -1541.3114230985057,
+          "fav_bets": 1,
+          "dog_bets": 87
+        },
+        "2022-10": {
+          "bets": 15,
+          "wins": 10,
+          "pnl": 169.77055114162476,
+          "fav_bets": 0,
+          "dog_bets": 15
+        }
+      }
+    },
+    "2023": {
+      "total_bets": 520,
+      "total_wins": 313,
+      "win_rate": 0.6019,
+      "total_wagered": 52000,
+      "total_pnl": 1058.7,
+      "roi": 0.0204,
+      "fav_bets": 16,
+      "fav_wins": 11,
+      "fav_wr": 0.6875,
+      "fav_pnl": 544.08,
+      "dog_bets": 504,
+      "dog_wins": 302,
+      "dog_wr": 0.5992,
+      "dog_pnl": 514.62,
+      "monthly": {
+        "2023-03": {
+          "bets": 5,
+          "wins": 5,
+          "pnl": 325.11370404461525,
+          "fav_bets": 0,
+          "dog_bets": 5
+        },
+        "2023-04": {
+          "bets": 87,
+          "wins": 51,
+          "pnl": 46.70454867266421,
+          "fav_bets": 0,
+          "dog_bets": 87
+        },
+        "2023-05": {
+          "bets": 93,
+          "wins": 60,
+          "pnl": 749.6072998096557,
+          "fav_bets": 3,
+          "dog_bets": 90
+        },
+        "2023-06": {
+          "bets": 84,
+          "wins": 41,
+          "pnl": -1427.0766345872744,
+          "fav_bets": 2,
+          "dog_bets": 82
+        },
+        "2023-07": {
+          "bets": 79,
+          "wins": 45,
+          "pnl": -186.16270700490918,
+          "fav_bets": 3,
+          "dog_bets": 76
+        },
+        "2023-08": {
+          "bets": 84,
+          "wins": 51,
+          "pnl": 198.26552373408742,
+          "fav_bets": 4,
+          "dog_bets": 80
+        },
+        "2023-09": {
+          "bets": 85,
+          "wins": 58,
+          "pnl": 1331.8267722561668,
+          "fav_bets": 4,
+          "dog_bets": 81
+        },
+        "2023-10": {
+          "bets": 3,
+          "wins": 2,
+          "pnl": 20.4225352112676,
+          "fav_bets": 0,
+          "dog_bets": 3
+        }
+      }
+    },
+    "2024": {
+      "total_bets": 513,
+      "total_wins": 319,
+      "win_rate": 0.6218,
+      "total_wagered": 51300,
+      "total_pnl": 435.89,
+      "roi": 0.0085,
+      "fav_bets": 7,
+      "fav_wins": 4,
+      "fav_wr": 0.5714,
+      "fav_pnl": 98.93,
+      "dog_bets": 506,
+      "dog_wins": 315,
+      "dog_wr": 0.6225,
+      "dog_pnl": 336.95,
+      "monthly": {
+        "2024-03": {
+          "bets": 10,
+          "wins": 9,
+          "pnl": 433.68611663195264,
+          "fav_bets": 0,
+          "dog_bets": 10
+        },
+        "2024-04": {
+          "bets": 87,
+          "wins": 48,
+          "pnl": -923.910297685818,
+          "fav_bets": 0,
+          "dog_bets": 87
+        },
+        "2024-05": {
+          "bets": 89,
+          "wins": 59,
+          "pnl": 590.4711933156684,
+          "fav_bets": 0,
+          "dog_bets": 89
+        },
+        "2024-06": {
+          "bets": 87,
+          "wins": 49,
+          "pnl": -613.0935864343646,
+          "fav_bets": 1,
+          "dog_bets": 86
+        },
+        "2024-07": {
+          "bets": 76,
+          "wins": 51,
+          "pnl": 593.1343085078055,
+          "fav_bets": 1,
+          "dog_bets": 75
+        },
+        "2024-08": {
+          "bets": 85,
+          "wins": 49,
+          "pnl": -660.3545084456922,
+          "fav_bets": 5,
+          "dog_bets": 80
+        },
+        "2024-09": {
+          "bets": 79,
+          "wins": 54,
+          "pnl": 1015.953712618476,
+          "fav_bets": 0,
+          "dog_bets": 79
+        }
+      }
+    },
+    "2025": {
+      "total_bets": 411,
+      "total_wins": 270,
+      "win_rate": 0.6569,
+      "total_wagered": 41100,
+      "total_pnl": 2900.98,
+      "roi": 0.0706,
+      "fav_bets": 4,
+      "fav_wins": 3,
+      "fav_wr": 0.75,
+      "fav_pnl": 185.23,
+      "dog_bets": 407,
+      "dog_wins": 267,
+      "dog_wr": 0.656,
+      "dog_pnl": 2715.75,
+      "monthly": {
+        "2025-03": {
+          "bets": 15,
+          "wins": 9,
+          "pnl": -50.90794264106394,
+          "fav_bets": 0,
+          "dog_bets": 15
+        },
+        "2025-04": {
+          "bets": 88,
+          "wins": 54,
+          "pnl": -30.584878124744172,
+          "fav_bets": 1,
+          "dog_bets": 87
+        },
+        "2025-05": {
+          "bets": 93,
+          "wins": 63,
+          "pnl": 950.268388094498,
+          "fav_bets": 3,
+          "dog_bets": 90
+        },
+        "2025-06": {
+          "bets": 90,
+          "wins": 65,
+          "pnl": 1602.1161778925475,
+          "fav_bets": 0,
+          "dog_bets": 90
+        },
+        "2025-07": {
+          "bets": 79,
+          "wins": 52,
+          "pnl": 632.0257621832287,
+          "fav_bets": 0,
+          "dog_bets": 79
+        },
+        "2025-08": {
+          "bets": 46,
+          "wins": 27,
+          "pnl": -201.9385948914279,
+          "fav_bets": 0,
+          "dog_bets": 46
+        }
+      }
+    }
+  },
+  "proportional_50_total": {
+    "pnl": 19.18,
+    "wagered": 98650,
+    "roi": 0.0002
+  },
+  "threshold_analysis": {
+    "0.55": {
+      "2022": {
+        "total_bets": 534,
+        "total_wins": 299,
+        "win_rate": 0.5599,
+        "total_wagered": 53400,
+        "total_pnl": -3041.09,
+        "roi": -0.0569,
+        "fav_bets": 34,
+        "fav_wins": 20,
+        "fav_wr": 0.5882,
+        "fav_pnl": 444.93,
+        "dog_bets": 500,
+        "dog_wins": 279,
+        "dog_wr": 0.558,
+        "dog_pnl": -3486.02,
+        "monthly": {
+          "2022-04": {
+            "bets": 72,
+            "wins": 35,
+            "pnl": -1402.0701026773147,
+            "fav_bets": 0,
+            "dog_bets": 72
+          },
+          "2022-05": {
+            "bets": 93,
+            "wins": 57,
+            "pnl": 145.23278111891847,
+            "fav_bets": 8,
+            "dog_bets": 85
+          },
+          "2022-06": {
+            "bets": 90,
+            "wins": 47,
+            "pnl": -1011.1395008907912,
+            "fav_bets": 11,
+            "dog_bets": 79
+          },
+          "2022-07": {
+            "bets": 84,
+            "wins": 53,
+            "pnl": 690.5759818689585,
+            "fav_bets": 7,
+            "dog_bets": 77
+          },
+          "2022-08": {
+            "bets": 92,
+            "wins": 53,
+            "pnl": -207.82051453072168,
+            "fav_bets": 5,
+            "dog_bets": 87
+          },
+          "2022-09": {
+            "bets": 88,
+            "wins": 45,
+            "pnl": -1275.9073139367165,
+            "fav_bets": 3,
+            "dog_bets": 85
+          },
+          "2022-10": {
+            "bets": 15,
+            "wins": 9,
+            "pnl": 20.0379308207691,
+            "fav_bets": 0,
+            "dog_bets": 15
+          }
+        }
+      },
+      "2023": {
+        "total_bets": 540,
+        "total_wins": 318,
+        "win_rate": 0.5889,
+        "total_wagered": 54000,
+        "total_pnl": -356.72,
+        "roi": -0.0066,
+        "fav_bets": 21,
+        "fav_wins": 12,
+        "fav_wr": 0.5714,
+        "fav_pnl": 231.98,
+        "dog_bets": 519,
+        "dog_wins": 306,
+        "dog_wr": 0.5896,
+        "dog_pnl": -588.71,
+        "monthly": {
+          "2023-03": {
+            "bets": 5,
+            "wins": 5,
+            "pnl": 325.11370404461525,
+            "fav_bets": 0,
+            "dog_bets": 5
+          },
+          "2023-04": {
+            "bets": 90,
+            "wins": 47,
+            "pnl": -968.3817262412264,
+            "fav_bets": 1,
+            "dog_bets": 89
+          },
+          "2023-05": {
+            "bets": 93,
+            "wins": 56,
+            "pnl": 54.71252230475814,
+            "fav_bets": 4,
+            "dog_bets": 89
+          },
+          "2023-06": {
+            "bets": 89,
+            "wins": 51,
+            "pnl": -382.2137959375831,
+            "fav_bets": 1,
+            "dog_bets": 88
+          },
+          "2023-07": {
+            "bets": 81,
+            "wins": 48,
+            "pnl": 175.33036618360995,
+            "fav_bets": 5,
+            "dog_bets": 76
+          },
+          "2023-08": {
+            "bets": 90,
+            "wins": 53,
+            "pnl": -80.63943842404589,
+            "fav_bets": 6,
+            "dog_bets": 84
+          },
+          "2023-09": {
+            "bets": 89,
+            "wins": 56,
+            "pnl": 498.9334872717986,
+            "fav_bets": 4,
+            "dog_bets": 85
+          },
+          "2023-10": {
+            "bets": 3,
+            "wins": 2,
+            "pnl": 20.4225352112676,
+            "fav_bets": 0,
+            "dog_bets": 3
+          }
+        }
+      },
+      "2024": {
+        "total_bets": 537,
+        "total_wins": 331,
+        "win_rate": 0.6164,
+        "total_wagered": 53700,
+        "total_pnl": -478.93,
+        "roi": -0.0089,
+        "fav_bets": 8,
+        "fav_wins": 3,
+        "fav_wr": 0.375,
+        "fav_pnl": -245.98,
+        "dog_bets": 529,
+        "dog_wins": 328,
+        "dog_wr": 0.62,
+        "dog_pnl": -232.96,
+        "monthly": {
+          "2024-03": {
+            "bets": 11,
+            "wins": 8,
+            "pnl": 172.71050687585506,
+            "fav_bets": 0,
+            "dog_bets": 11
+          },
+          "2024-04": {
+            "bets": 89,
+            "wins": 49,
+            "pnl": -1066.0639650839896,
+            "fav_bets": 0,
+            "dog_bets": 89
+          },
+          "2024-05": {
+            "bets": 91,
+            "wins": 59,
+            "pnl": 370.0927784713694,
+            "fav_bets": 2,
+            "dog_bets": 89
+          },
+          "2024-06": {
+            "bets": 90,
+            "wins": 53,
+            "pnl": -390.2136073047038,
+            "fav_bets": 1,
+            "dog_bets": 89
+          },
+          "2024-07": {
+            "bets": 79,
+            "wins": 49,
+            "pnl": -115.75156463025,
+            "fav_bets": 0,
+            "dog_bets": 79
+          },
+          "2024-08": {
+            "bets": 92,
+            "wins": 56,
+            "pnl": -209.99800395133096,
+            "fav_bets": 5,
+            "dog_bets": 87
+          },
+          "2024-09": {
+            "bets": 85,
+            "wins": 57,
+            "pnl": 760.2923837908594,
+            "fav_bets": 0,
+            "dog_bets": 85
+          }
+        }
+      },
+      "2025": {
+        "total_bets": 412,
+        "total_wins": 261,
+        "win_rate": 0.6335,
+        "total_wagered": 41200,
+        "total_pnl": 1818.34,
+        "roi": 0.0441,
+        "fav_bets": 5,
+        "fav_wins": 2,
+        "fav_wr": 0.4,
+        "fav_pnl": -75.01,
+        "dog_bets": 407,
+        "dog_wins": 259,
+        "dog_wr": 0.6364,
+        "dog_pnl": 1893.35,
+        "monthly": {
+          "2025-03": {
+            "bets": 15,
+            "wins": 7,
+            "pnl": -392.71075052629317,
+            "fav_bets": 0,
+            "dog_bets": 15
+          },
+          "2025-04": {
+            "bets": 89,
+            "wins": 48,
+            "pnl": -912.2448317943495,
+            "fav_bets": 1,
+            "dog_bets": 88
+          },
+          "2025-05": {
+            "bets": 93,
+            "wins": 62,
+            "pnl": 1074.2993387010217,
+            "fav_bets": 4,
+            "dog_bets": 89
+          },
+          "2025-06": {
+            "bets": 90,
+            "wins": 62,
+            "pnl": 1026.4536629742001,
+            "fav_bets": 0,
+            "dog_bets": 90
+          },
+          "2025-07": {
+            "bets": 79,
+            "wins": 55,
+            "pnl": 1147.4726853678596,
+            "fav_bets": 0,
+            "dog_bets": 79
+          },
+          "2025-08": {
+            "bets": 46,
+            "wins": 27,
+            "pnl": -124.92524545137782,
+            "fav_bets": 0,
+            "dog_bets": 46
+          }
+        }
+      }
+    },
+    "0.57": {
+      "2022": {
+        "total_bets": 529,
+        "total_wins": 289,
+        "win_rate": 0.5463,
+        "total_wagered": 52900,
+        "total_pnl": -4357.21,
+        "roi": -0.0824,
+        "fav_bets": 24,
+        "fav_wins": 13,
+        "fav_wr": 0.5417,
+        "fav_pnl": 202.97,
+        "dog_bets": 505,
+        "dog_wins": 276,
+        "dog_wr": 0.5465,
+        "dog_pnl": -4560.18,
+        "monthly": {
+          "2022-04": {
+            "bets": 72,
+            "wins": 34,
+            "pnl": -1544.7733130026586,
+            "fav_bets": 0,
+            "dog_bets": 72
+          },
+          "2022-05": {
+            "bets": 92,
+            "wins": 56,
+            "pnl": 9.241009620564412,
+            "fav_bets": 4,
+            "dog_bets": 88
+          },
+          "2022-06": {
+            "bets": 87,
+            "wins": 44,
+            "pnl": -1218.1705053336223,
+            "fav_bets": 11,
+            "dog_bets": 76
+          },
+          "2022-07": {
+            "bets": 84,
+            "wins": 53,
+            "pnl": 654.3541910207007,
+            "fav_bets": 5,
+            "dog_bets": 79
+          },
+          "2022-08": {
+            "bets": 91,
+            "wins": 49,
+            "pnl": -886.3176275891368,
+            "fav_bets": 3,
+            "dog_bets": 88
+          },
+          "2022-09": {
+            "bets": 88,
+            "wins": 43,
+            "pnl": -1541.3114230985057,
+            "fav_bets": 1,
+            "dog_bets": 87
+          },
+          "2022-10": {
+            "bets": 15,
+            "wins": 10,
+            "pnl": 169.77055114162476,
+            "fav_bets": 0,
+            "dog_bets": 15
+          }
+        }
+      },
+      "2023": {
+        "total_bets": 520,
+        "total_wins": 313,
+        "win_rate": 0.6019,
+        "total_wagered": 52000,
+        "total_pnl": 1058.7,
+        "roi": 0.0204,
+        "fav_bets": 16,
+        "fav_wins": 11,
+        "fav_wr": 0.6875,
+        "fav_pnl": 544.08,
+        "dog_bets": 504,
+        "dog_wins": 302,
+        "dog_wr": 0.5992,
+        "dog_pnl": 514.62,
+        "monthly": {
+          "2023-03": {
+            "bets": 5,
+            "wins": 5,
+            "pnl": 325.11370404461525,
+            "fav_bets": 0,
+            "dog_bets": 5
+          },
+          "2023-04": {
+            "bets": 87,
+            "wins": 51,
+            "pnl": 46.70454867266421,
+            "fav_bets": 0,
+            "dog_bets": 87
+          },
+          "2023-05": {
+            "bets": 93,
+            "wins": 60,
+            "pnl": 749.6072998096557,
+            "fav_bets": 3,
+            "dog_bets": 90
+          },
+          "2023-06": {
+            "bets": 84,
+            "wins": 41,
+            "pnl": -1427.0766345872744,
+            "fav_bets": 2,
+            "dog_bets": 82
+          },
+          "2023-07": {
+            "bets": 79,
+            "wins": 45,
+            "pnl": -186.16270700490918,
+            "fav_bets": 3,
+            "dog_bets": 76
+          },
+          "2023-08": {
+            "bets": 84,
+            "wins": 51,
+            "pnl": 198.26552373408742,
+            "fav_bets": 4,
+            "dog_bets": 80
+          },
+          "2023-09": {
+            "bets": 85,
+            "wins": 58,
+            "pnl": 1331.8267722561668,
+            "fav_bets": 4,
+            "dog_bets": 81
+          },
+          "2023-10": {
+            "bets": 3,
+            "wins": 2,
+            "pnl": 20.4225352112676,
+            "fav_bets": 0,
+            "dog_bets": 3
+          }
+        }
+      },
+      "2024": {
+        "total_bets": 513,
+        "total_wins": 319,
+        "win_rate": 0.6218,
+        "total_wagered": 51300,
+        "total_pnl": 435.89,
+        "roi": 0.0085,
+        "fav_bets": 7,
+        "fav_wins": 4,
+        "fav_wr": 0.5714,
+        "fav_pnl": 98.93,
+        "dog_bets": 506,
+        "dog_wins": 315,
+        "dog_wr": 0.6225,
+        "dog_pnl": 336.95,
+        "monthly": {
+          "2024-03": {
+            "bets": 10,
+            "wins": 9,
+            "pnl": 433.68611663195264,
+            "fav_bets": 0,
+            "dog_bets": 10
+          },
+          "2024-04": {
+            "bets": 87,
+            "wins": 48,
+            "pnl": -923.910297685818,
+            "fav_bets": 0,
+            "dog_bets": 87
+          },
+          "2024-05": {
+            "bets": 89,
+            "wins": 59,
+            "pnl": 590.4711933156684,
+            "fav_bets": 0,
+            "dog_bets": 89
+          },
+          "2024-06": {
+            "bets": 87,
+            "wins": 49,
+            "pnl": -613.0935864343646,
+            "fav_bets": 1,
+            "dog_bets": 86
+          },
+          "2024-07": {
+            "bets": 76,
+            "wins": 51,
+            "pnl": 593.1343085078055,
+            "fav_bets": 1,
+            "dog_bets": 75
+          },
+          "2024-08": {
+            "bets": 85,
+            "wins": 49,
+            "pnl": -660.3545084456922,
+            "fav_bets": 5,
+            "dog_bets": 80
+          },
+          "2024-09": {
+            "bets": 79,
+            "wins": 54,
+            "pnl": 1015.953712618476,
+            "fav_bets": 0,
+            "dog_bets": 79
+          }
+        }
+      },
+      "2025": {
+        "total_bets": 411,
+        "total_wins": 270,
+        "win_rate": 0.6569,
+        "total_wagered": 41100,
+        "total_pnl": 2900.98,
+        "roi": 0.0706,
+        "fav_bets": 4,
+        "fav_wins": 3,
+        "fav_wr": 0.75,
+        "fav_pnl": 185.23,
+        "dog_bets": 407,
+        "dog_wins": 267,
+        "dog_wr": 0.656,
+        "dog_pnl": 2715.75,
+        "monthly": {
+          "2025-03": {
+            "bets": 15,
+            "wins": 9,
+            "pnl": -50.90794264106394,
+            "fav_bets": 0,
+            "dog_bets": 15
+          },
+          "2025-04": {
+            "bets": 88,
+            "wins": 54,
+            "pnl": -30.584878124744172,
+            "fav_bets": 1,
+            "dog_bets": 87
+          },
+          "2025-05": {
+            "bets": 93,
+            "wins": 63,
+            "pnl": 950.268388094498,
+            "fav_bets": 3,
+            "dog_bets": 90
+          },
+          "2025-06": {
+            "bets": 90,
+            "wins": 65,
+            "pnl": 1602.1161778925475,
+            "fav_bets": 0,
+            "dog_bets": 90
+          },
+          "2025-07": {
+            "bets": 79,
+            "wins": 52,
+            "pnl": 632.0257621832287,
+            "fav_bets": 0,
+            "dog_bets": 79
+          },
+          "2025-08": {
+            "bets": 46,
+            "wins": 27,
+            "pnl": -201.9385948914279,
+            "fav_bets": 0,
+            "dog_bets": 46
+          }
+        }
+      }
+    },
+    "0.6": {
+      "2022": {
+        "total_bets": 504,
+        "total_wins": 272,
+        "win_rate": 0.5397,
+        "total_wagered": 50400,
+        "total_pnl": -5008.14,
+        "roi": -0.0994,
+        "fav_bets": 19,
+        "fav_wins": 10,
+        "fav_wr": 0.5263,
+        "fav_pnl": 61.46,
+        "dog_bets": 485,
+        "dog_wins": 262,
+        "dog_wr": 0.5402,
+        "dog_pnl": -5069.6,
+        "monthly": {
+          "2022-04": {
+            "bets": 71,
+            "wins": 36,
+            "pnl": -1080.0359768889114,
+            "fav_bets": 0,
+            "dog_bets": 71
+          },
+          "2022-05": {
+            "bets": 88,
+            "wins": 51,
+            "pnl": -385.49147013058143,
+            "fav_bets": 4,
+            "dog_bets": 84
+          },
+          "2022-06": {
+            "bets": 84,
+            "wins": 41,
+            "pnl": -1556.824650410467,
+            "fav_bets": 8,
+            "dog_bets": 76
+          },
+          "2022-07": {
+            "bets": 82,
+            "wins": 55,
+            "pnl": 1085.1786216688843,
+            "fav_bets": 2,
+            "dog_bets": 80
+          },
+          "2022-08": {
+            "bets": 85,
+            "wins": 41,
+            "pnl": -1646.2852039032389,
+            "fav_bets": 5,
+            "dog_bets": 80
+          },
+          "2022-09": {
+            "bets": 82,
+            "wins": 40,
+            "pnl": -1584.906323493927,
+            "fav_bets": 0,
+            "dog_bets": 82
+          },
+          "2022-10": {
+            "bets": 12,
+            "wins": 8,
+            "pnl": 160.22281639928696,
+            "fav_bets": 0,
+            "dog_bets": 12
+          }
+        }
+      },
+      "2023": {
+        "total_bets": 416,
+        "total_wins": 253,
+        "win_rate": 0.6082,
+        "total_wagered": 41600,
+        "total_pnl": 566.34,
+        "roi": 0.0136,
+        "fav_bets": 8,
+        "fav_wins": 7,
+        "fav_wr": 0.875,
+        "fav_pnl": 521.55,
+        "dog_bets": 408,
+        "dog_wins": 246,
+        "dog_wr": 0.6029,
+        "dog_pnl": 44.79,
+        "monthly": {
+          "2023-03": {
+            "bets": 4,
+            "wins": 2,
+            "pnl": -55.46251993620415,
+            "fav_bets": 0,
+            "dog_bets": 4
+          },
+          "2023-04": {
+            "bets": 67,
+            "wins": 38,
+            "pnl": -254.86684061493156,
+            "fav_bets": 0,
+            "dog_bets": 67
+          },
+          "2023-05": {
+            "bets": 80,
+            "wins": 54,
+            "pnl": 1027.238019096715,
+            "fav_bets": 1,
+            "dog_bets": 79
+          },
+          "2023-06": {
+            "bets": 67,
+            "wins": 30,
+            "pnl": -1625.2608269713394,
+            "fav_bets": 1,
+            "dog_bets": 66
+          },
+          "2023-07": {
+            "bets": 75,
+            "wins": 46,
+            "pnl": 212.77503272068026,
+            "fav_bets": 4,
+            "dog_bets": 71
+          },
+          "2023-08": {
+            "bets": 65,
+            "wins": 42,
+            "pnl": 324.0441640933053,
+            "fav_bets": 1,
+            "dog_bets": 64
+          },
+          "2023-09": {
+            "bets": 55,
+            "wins": 39,
+            "pnl": 917.4474335137388,
+            "fav_bets": 1,
+            "dog_bets": 54
+          },
+          "2023-10": {
+            "bets": 3,
+            "wins": 2,
+            "pnl": 20.4225352112676,
+            "fav_bets": 0,
+            "dog_bets": 3
+          }
+        }
+      },
+      "2024": {
+        "total_bets": 383,
+        "total_wins": 231,
+        "win_rate": 0.6031,
+        "total_wagered": 38300,
+        "total_pnl": -690.84,
+        "roi": -0.018,
+        "fav_bets": 4,
+        "fav_wins": 3,
+        "fav_wr": 0.75,
+        "fav_pnl": 245.97,
+        "dog_bets": 379,
+        "dog_wins": 228,
+        "dog_wr": 0.6016,
+        "dog_pnl": -936.81,
+        "monthly": {
+          "2024-03": {
+            "bets": 7,
+            "wins": 6,
+            "pnl": 244.79553770377967,
+            "fav_bets": 0,
+            "dog_bets": 7
+          },
+          "2024-04": {
+            "bets": 70,
+            "wins": 33,
+            "pnl": -1683.2633556746957,
+            "fav_bets": 0,
+            "dog_bets": 70
+          },
+          "2024-05": {
+            "bets": 66,
+            "wins": 44,
+            "pnl": 562.4958473138499,
+            "fav_bets": 0,
+            "dog_bets": 66
+          },
+          "2024-06": {
+            "bets": 57,
+            "wins": 34,
+            "pnl": -98.15393137707588,
+            "fav_bets": 1,
+            "dog_bets": 56
+          },
+          "2024-07": {
+            "bets": 59,
+            "wins": 41,
+            "pnl": 789.8955988602602,
+            "fav_bets": 2,
+            "dog_bets": 57
+          },
+          "2024-08": {
+            "bets": 78,
+            "wins": 46,
+            "pnl": -464.7591779720632,
+            "fav_bets": 1,
+            "dog_bets": 77
+          },
+          "2024-09": {
+            "bets": 46,
+            "wins": 27,
+            "pnl": -41.8492897872687,
+            "fav_bets": 0,
+            "dog_bets": 46
+          }
+        }
+      },
+      "2025": {
+        "total_bets": 351,
+        "total_wins": 229,
+        "win_rate": 0.6524,
+        "total_wagered": 35100,
+        "total_pnl": 2194.68,
+        "roi": 0.0625,
+        "fav_bets": 3,
+        "fav_wins": 2,
+        "fav_wr": 0.6667,
+        "fav_pnl": 130.91,
+        "dog_bets": 348,
+        "dog_wins": 227,
+        "dog_wr": 0.6523,
+        "dog_pnl": 2063.77,
+        "monthly": {
+          "2025-03": {
+            "bets": 13,
+            "wins": 8,
+            "pnl": -29.758569937729135,
+            "fav_bets": 0,
+            "dog_bets": 13
+          },
+          "2025-04": {
+            "bets": 72,
+            "wins": 39,
+            "pnl": -843.6549205056966,
+            "fav_bets": 0,
+            "dog_bets": 72
+          },
+          "2025-05": {
+            "bets": 81,
+            "wins": 55,
+            "pnl": 882.4383720223352,
+            "fav_bets": 3,
+            "dog_bets": 78
+          },
+          "2025-06": {
+            "bets": 75,
+            "wins": 52,
+            "pnl": 930.2699458235678,
+            "fav_bets": 0,
+            "dog_bets": 75
+          },
+          "2025-07": {
+            "bets": 72,
+            "wins": 49,
+            "pnl": 818.3519454506936,
+            "fav_bets": 0,
+            "dog_bets": 72
+          },
+          "2025-08": {
+            "bets": 38,
+            "wins": 26,
+            "pnl": 437.0340838666449,
+            "fav_bets": 0,
+            "dog_bets": 38
+          }
+        }
+      }
+    },
+    "0.63": {
+      "2022": {
+        "total_bets": 385,
+        "total_wins": 212,
+        "win_rate": 0.5506,
+        "total_wagered": 38500,
+        "total_pnl": -3629.53,
+        "roi": -0.0943,
+        "fav_bets": 11,
+        "fav_wins": 6,
+        "fav_wr": 0.5455,
+        "fav_pnl": 60.04,
+        "dog_bets": 374,
+        "dog_wins": 206,
+        "dog_wr": 0.5508,
+        "dog_pnl": -3689.57,
+        "monthly": {
+          "2022-04": {
+            "bets": 60,
+            "wins": 27,
+            "pnl": -1519.9016883352137,
+            "fav_bets": 0,
+            "dog_bets": 60
+          },
+          "2022-05": {
+            "bets": 70,
+            "wins": 44,
+            "pnl": 250.87183926785224,
+            "fav_bets": 5,
+            "dog_bets": 65
+          },
+          "2022-06": {
+            "bets": 61,
+            "wins": 31,
+            "pnl": -1043.2377242717853,
+            "fav_bets": 4,
+            "dog_bets": 57
+          },
+          "2022-07": {
+            "bets": 59,
+            "wins": 36,
+            "pnl": 34.06969607454511,
+            "fav_bets": 0,
+            "dog_bets": 59
+          },
+          "2022-08": {
+            "bets": 62,
+            "wins": 29,
+            "pnl": -1369.1547066715495,
+            "fav_bets": 2,
+            "dog_bets": 60
+          },
+          "2022-09": {
+            "bets": 68,
+            "wins": 41,
+            "pnl": -128.77400182608002,
+            "fav_bets": 0,
+            "dog_bets": 68
+          },
+          "2022-10": {
+            "bets": 5,
+            "wins": 4,
+            "pnl": 146.5961239428073,
+            "fav_bets": 0,
+            "dog_bets": 5
+          }
+        }
+      },
+      "2023": {
+        "total_bets": 206,
+        "total_wins": 131,
+        "win_rate": 0.6359,
+        "total_wagered": 20600,
+        "total_pnl": 1038.24,
+        "roi": 0.0504,
+        "fav_bets": 1,
+        "fav_wins": 1,
+        "fav_wr": 1.0,
+        "fav_pnl": 90.91,
+        "dog_bets": 205,
+        "dog_wins": 130,
+        "dog_wr": 0.6341,
+        "dog_pnl": 947.33,
+        "monthly": {
+          "2023-03": {
+            "bets": 1,
+            "wins": 1,
+            "pnl": 52.083333333333336,
+            "fav_bets": 0,
+            "dog_bets": 1
+          },
+          "2023-04": {
+            "bets": 34,
+            "wins": 17,
+            "pnl": -602.1643746982131,
+            "fav_bets": 0,
+            "dog_bets": 34
+          },
+          "2023-05": {
+            "bets": 50,
+            "wins": 34,
+            "pnl": 653.8415972871637,
+            "fav_bets": 0,
+            "dog_bets": 50
+          },
+          "2023-06": {
+            "bets": 22,
+            "wins": 11,
+            "pnl": -290.22854044002213,
+            "fav_bets": 0,
+            "dog_bets": 22
+          },
+          "2023-07": {
+            "bets": 50,
+            "wins": 33,
+            "pnl": 566.4584203065847,
+            "fav_bets": 1,
+            "dog_bets": 49
+          },
+          "2023-08": {
+            "bets": 27,
+            "wins": 18,
+            "pnl": 133.79965771780542,
+            "fav_bets": 0,
+            "dog_bets": 27
+          },
+          "2023-09": {
+            "bets": 20,
+            "wins": 16,
+            "pnl": 533.5386577038889,
+            "fav_bets": 0,
+            "dog_bets": 20
+          },
+          "2023-10": {
+            "bets": 2,
+            "wins": 1,
+            "pnl": -9.090909090909093,
+            "fav_bets": 0,
+            "dog_bets": 2
+          }
+        }
+      },
+      "2024": {
+        "total_bets": 183,
+        "total_wins": 114,
+        "win_rate": 0.623,
+        "total_wagered": 18300,
+        "total_pnl": 158.19,
+        "roi": 0.0086,
+        "fav_bets": 4,
+        "fav_wins": 3,
+        "fav_wr": 0.75,
+        "fav_pnl": 203.69,
+        "dog_bets": 179,
+        "dog_wins": 111,
+        "dog_wr": 0.6201,
+        "dog_pnl": -45.49,
+        "monthly": {
+          "2024-03": {
+            "bets": 2,
+            "wins": 1,
+            "pnl": -48.453608247422686,
+            "fav_bets": 0,
+            "dog_bets": 2
+          },
+          "2024-04": {
+            "bets": 25,
+            "wins": 13,
+            "pnl": -360.2613275232897,
+            "fav_bets": 0,
+            "dog_bets": 25
+          },
+          "2024-05": {
+            "bets": 39,
+            "wins": 27,
+            "pnl": 459.70069619802246,
+            "fav_bets": 0,
+            "dog_bets": 39
+          },
+          "2024-06": {
+            "bets": 25,
+            "wins": 12,
+            "pnl": -574.7408691013304,
+            "fav_bets": 0,
+            "dog_bets": 25
+          },
+          "2024-07": {
+            "bets": 30,
+            "wins": 21,
+            "pnl": 424.65140158730503,
+            "fav_bets": 3,
+            "dog_bets": 27
+          },
+          "2024-08": {
+            "bets": 42,
+            "wins": 29,
+            "pnl": 415.76471502275933,
+            "fav_bets": 1,
+            "dog_bets": 41
+          },
+          "2024-09": {
+            "bets": 20,
+            "wins": 11,
+            "pnl": -158.4676349913791,
+            "fav_bets": 0,
+            "dog_bets": 20
+          }
+        }
+      },
+      "2025": {
+        "total_bets": 191,
+        "total_wins": 131,
+        "win_rate": 0.6859,
+        "total_wagered": 19100,
+        "total_pnl": 2177.46,
+        "roi": 0.114,
+        "fav_bets": 1,
+        "fav_wins": 1,
+        "fav_wr": 1.0,
+        "fav_pnl": 140.0,
+        "dog_bets": 190,
+        "dog_wins": 130,
+        "dog_wr": 0.6842,
+        "dog_pnl": 2037.46,
+        "monthly": {
+          "2025-03": {
+            "bets": 8,
+            "wins": 6,
+            "pnl": 152.33325971964356,
+            "fav_bets": 0,
+            "dog_bets": 8
+          },
+          "2025-04": {
+            "bets": 36,
+            "wins": 21,
+            "pnl": -187.18238760341566,
+            "fav_bets": 0,
+            "dog_bets": 36
+          },
+          "2025-05": {
+            "bets": 38,
+            "wins": 26,
+            "pnl": 468.46031071300274,
+            "fav_bets": 1,
+            "dog_bets": 37
+          },
+          "2025-06": {
+            "bets": 42,
+            "wins": 28,
+            "pnl": 332.54150679224983,
+            "fav_bets": 0,
+            "dog_bets": 42
+          },
+          "2025-07": {
+            "bets": 49,
+            "wins": 37,
+            "pnl": 1109.966918330456,
+            "fav_bets": 0,
+            "dog_bets": 49
+          },
+          "2025-08": {
+            "bets": 18,
+            "wins": 13,
+            "pnl": 301.337248414337,
+            "fav_bets": 0,
+            "dog_bets": 18
+          }
+        }
+      }
+    },
+    "0.65": {
+      "2022": {
+        "total_bets": 253,
+        "total_wins": 145,
+        "win_rate": 0.5731,
+        "total_wagered": 25300,
+        "total_pnl": -1672.04,
+        "roi": -0.0661,
+        "fav_bets": 6,
+        "fav_wins": 4,
+        "fav_wr": 0.6667,
+        "fav_pnl": 114.04,
+        "dog_bets": 247,
+        "dog_wins": 141,
+        "dog_wr": 0.5709,
+        "dog_pnl": -1786.07,
+        "monthly": {
+          "2022-04": {
+            "bets": 47,
+            "wins": 21,
+            "pnl": -1200.4097821963383,
+            "fav_bets": 0,
+            "dog_bets": 47
+          },
+          "2022-05": {
+            "bets": 48,
+            "wins": 31,
+            "pnl": 151.79021137716336,
+            "fav_bets": 1,
+            "dog_bets": 47
+          },
+          "2022-06": {
+            "bets": 33,
+            "wins": 17,
+            "pnl": -572.0510660634939,
+            "fav_bets": 4,
+            "dog_bets": 29
+          },
+          "2022-07": {
+            "bets": 43,
+            "wins": 26,
+            "pnl": 19.991153930032908,
+            "fav_bets": 0,
+            "dog_bets": 43
+          },
+          "2022-08": {
+            "bets": 35,
+            "wins": 19,
+            "pnl": -308.13437434927755,
+            "fav_bets": 1,
+            "dog_bets": 34
+          },
+          "2022-09": {
+            "bets": 43,
+            "wins": 28,
+            "pnl": 149.00600831825764,
+            "fav_bets": 0,
+            "dog_bets": 43
+          },
+          "2022-10": {
+            "bets": 4,
+            "wins": 3,
+            "pnl": 87.77259453104259,
+            "fav_bets": 0,
+            "dog_bets": 4
+          }
+        }
+      },
+      "2023": {
+        "total_bets": 92,
+        "total_wins": 59,
+        "win_rate": 0.6413,
+        "total_wagered": 9200,
+        "total_pnl": 366.28,
+        "roi": 0.0398,
+        "fav_bets": 2,
+        "fav_wins": 1,
+        "fav_wr": 0.5,
+        "fav_pnl": -9.09,
+        "dog_bets": 90,
+        "dog_wins": 58,
+        "dog_wr": 0.6444,
+        "dog_pnl": 375.37,
+        "monthly": {
+          "2023-03": {
+            "bets": 1,
+            "wins": 1,
+            "pnl": 52.083333333333336,
+            "fav_bets": 0,
+            "dog_bets": 1
+          },
+          "2023-04": {
+            "bets": 13,
+            "wins": 6,
+            "pnl": -323.3882783882784,
+            "fav_bets": 0,
+            "dog_bets": 13
+          },
+          "2023-05": {
+            "bets": 21,
+            "wins": 18,
+            "pnl": 903.0816956538273,
+            "fav_bets": 0,
+            "dog_bets": 21
+          },
+          "2023-06": {
+            "bets": 8,
+            "wins": 3,
+            "pnl": -326.593137254902,
+            "fav_bets": 0,
+            "dog_bets": 8
+          },
+          "2023-07": {
+            "bets": 26,
+            "wins": 15,
+            "pnl": -126.3115473348045,
+            "fav_bets": 2,
+            "dog_bets": 24
+          },
+          "2023-08": {
+            "bets": 15,
+            "wins": 10,
+            "pnl": 62.697191443099655,
+            "fav_bets": 0,
+            "dog_bets": 15
+          },
+          "2023-09": {
+            "bets": 8,
+            "wins": 6,
+            "pnl": 124.71174343173328,
+            "fav_bets": 0,
+            "dog_bets": 8
+          }
+        }
+      },
+      "2024": {
+        "total_bets": 88,
+        "total_wins": 50,
+        "win_rate": 0.5682,
+        "total_wagered": 8800,
+        "total_pnl": -740.66,
+        "roi": -0.0842,
+        "fav_bets": 2,
+        "fav_wins": 2,
+        "fav_wr": 1.0,
+        "fav_pnl": 221.72,
+        "dog_bets": 86,
+        "dog_wins": 48,
+        "dog_wr": 0.5581,
+        "dog_pnl": -962.38,
+        "monthly": {
+          "2024-03": {
+            "bets": 2,
+            "wins": 1,
+            "pnl": -48.453608247422686,
+            "fav_bets": 0,
+            "dog_bets": 2
+          },
+          "2024-04": {
+            "bets": 12,
+            "wins": 6,
+            "pnl": -240.9176031536803,
+            "fav_bets": 0,
+            "dog_bets": 12
+          },
+          "2024-05": {
+            "bets": 15,
+            "wins": 7,
+            "pnl": -361.68335370583185,
+            "fav_bets": 0,
+            "dog_bets": 15
+          },
+          "2024-06": {
+            "bets": 12,
+            "wins": 5,
+            "pnl": -414.89559496567506,
+            "fav_bets": 0,
+            "dog_bets": 12
+          },
+          "2024-07": {
+            "bets": 17,
+            "wins": 12,
+            "pnl": 288.15497182813783,
+            "fav_bets": 2,
+            "dog_bets": 15
+          },
+          "2024-08": {
+            "bets": 22,
+            "wins": 14,
+            "pnl": -12.19277333755732,
+            "fav_bets": 0,
+            "dog_bets": 22
+          },
+          "2024-09": {
+            "bets": 8,
+            "wins": 5,
+            "pnl": 49.32735247208933,
+            "fav_bets": 0,
+            "dog_bets": 8
+          }
+        }
+      },
+      "2025": {
+        "total_bets": 84,
+        "total_wins": 59,
+        "win_rate": 0.7024,
+        "total_wagered": 8400,
+        "total_pnl": 1256.86,
+        "roi": 0.1496,
+        "fav_bets": 1,
+        "fav_wins": 1,
+        "fav_wr": 1.0,
+        "fav_pnl": 140.0,
+        "dog_bets": 83,
+        "dog_wins": 58,
+        "dog_wr": 0.6988,
+        "dog_pnl": 1116.86,
+        "monthly": {
+          "2025-03": {
+            "bets": 4,
+            "wins": 2,
+            "pnl": -69.88543371522096,
+            "fav_bets": 0,
+            "dog_bets": 4
+          },
+          "2025-04": {
+            "bets": 14,
+            "wins": 9,
+            "pnl": 49.741219407930345,
+            "fav_bets": 0,
+            "dog_bets": 14
+          },
+          "2025-05": {
+            "bets": 20,
+            "wins": 13,
+            "pnl": 194.45364756660405,
+            "fav_bets": 1,
+            "dog_bets": 19
+          },
+          "2025-06": {
+            "bets": 12,
+            "wins": 9,
+            "pnl": 244.24176027341719,
+            "fav_bets": 0,
+            "dog_bets": 12
+          },
+          "2025-07": {
+            "bets": 27,
+            "wins": 22,
+            "pnl": 884.7835771580538,
+            "fav_bets": 0,
+            "dog_bets": 27
+          },
+          "2025-08": {
+            "bets": 7,
+            "wins": 4,
+            "pnl": -46.47820679212631,
+            "fav_bets": 0,
+            "dog_bets": 7
+          }
+        }
+      }
+    },
+    "0.68": {
+      "2022": {
+        "total_bets": 68,
+        "total_wins": 39,
+        "win_rate": 0.5735,
+        "total_wagered": 6800,
+        "total_pnl": -395.71,
+        "roi": -0.0582,
+        "fav_bets": 0,
+        "fav_wins": 0,
+        "fav_wr": 0,
+        "fav_pnl": 0,
+        "dog_bets": 68,
+        "dog_wins": 39,
+        "dog_wr": 0.5735,
+        "dog_pnl": -395.71,
+        "monthly": {
+          "2022-04": {
+            "bets": 9,
+            "wins": 6,
+            "pnl": 100.43819434890729,
+            "fav_bets": 0,
+            "dog_bets": 9
+          },
+          "2022-05": {
+            "bets": 16,
+            "wins": 11,
+            "pnl": 149.1256162279629,
+            "fav_bets": 0,
+            "dog_bets": 16
+          },
+          "2022-06": {
+            "bets": 9,
+            "wins": 5,
+            "pnl": -80.13425361653952,
+            "fav_bets": 0,
+            "dog_bets": 9
+          },
+          "2022-07": {
+            "bets": 12,
+            "wins": 6,
+            "pnl": -196.33485123755577,
+            "fav_bets": 0,
+            "dog_bets": 12
+          },
+          "2022-08": {
+            "bets": 11,
+            "wins": 3,
+            "pnl": -579.0757925479297,
+            "fav_bets": 0,
+            "dog_bets": 11
+          },
+          "2022-09": {
+            "bets": 11,
+            "wins": 8,
+            "pnl": 210.27172266169552,
+            "fav_bets": 0,
+            "dog_bets": 11
+          }
+        }
+      },
+      "2023": {
+        "total_bets": 17,
+        "total_wins": 12,
+        "win_rate": 0.7059,
+        "total_wagered": 1700,
+        "total_pnl": 249.22,
+        "roi": 0.1466,
+        "fav_bets": 0,
+        "fav_wins": 0,
+        "fav_wr": 0,
+        "fav_pnl": 0,
+        "dog_bets": 17,
+        "dog_wins": 12,
+        "dog_wr": 0.7059,
+        "dog_pnl": 249.22,
+        "monthly": {
+          "2023-03": {
+            "bets": 1,
+            "wins": 1,
+            "pnl": 52.083333333333336,
+            "fav_bets": 0,
+            "dog_bets": 1
+          },
+          "2023-04": {
+            "bets": 1,
+            "wins": 1,
+            "pnl": 54.94505494505495,
+            "fav_bets": 0,
+            "dog_bets": 1
+          },
+          "2023-05": {
+            "bets": 3,
+            "wins": 2,
+            "pnl": 48.5475352112676,
+            "fav_bets": 0,
+            "dog_bets": 3
+          },
+          "2023-06": {
+            "bets": 3,
+            "wins": 1,
+            "pnl": -137.5,
+            "fav_bets": 0,
+            "dog_bets": 3
+          },
+          "2023-07": {
+            "bets": 4,
+            "wins": 4,
+            "pnl": 252.27995758218452,
+            "fav_bets": 0,
+            "dog_bets": 4
+          },
+          "2023-08": {
+            "bets": 4,
+            "wins": 2,
+            "pnl": -73.22201607915895,
+            "fav_bets": 0,
+            "dog_bets": 4
+          },
+          "2023-09": {
+            "bets": 1,
+            "wins": 1,
+            "pnl": 52.083333333333336,
+            "fav_bets": 0,
+            "dog_bets": 1
+          }
+        }
+      },
+      "2024": {
+        "total_bets": 13,
+        "total_wins": 5,
+        "win_rate": 0.3846,
+        "total_wagered": 1300,
+        "total_pnl": -498.37,
+        "roi": -0.3834,
+        "fav_bets": 1,
+        "fav_wins": 1,
+        "fav_wr": 1.0,
+        "fav_pnl": 87.72,
+        "dog_bets": 12,
+        "dog_wins": 4,
+        "dog_wr": 0.3333,
+        "dog_pnl": -586.09,
+        "monthly": {
+          "2024-04": {
+            "bets": 2,
+            "wins": 1,
+            "pnl": -41.860465116279066,
+            "fav_bets": 0,
+            "dog_bets": 2
+          },
+          "2024-05": {
+            "bets": 2,
+            "wins": 0,
+            "pnl": -200.0,
+            "fav_bets": 0,
+            "dog_bets": 2
+          },
+          "2024-07": {
+            "bets": 5,
+            "wins": 3,
+            "pnl": -20.614035087719287,
+            "fav_bets": 1,
+            "dog_bets": 4
+          },
+          "2024-08": {
+            "bets": 2,
+            "wins": 1,
+            "pnl": -35.8974358974359,
+            "fav_bets": 0,
+            "dog_bets": 2
+          },
+          "2024-09": {
+            "bets": 2,
+            "wins": 0,
+            "pnl": -200.0,
+            "fav_bets": 0,
+            "dog_bets": 2
+          }
+        }
+      },
+      "2025": {
+        "total_bets": 14,
+        "total_wins": 9,
+        "win_rate": 0.6429,
+        "total_wagered": 1400,
+        "total_pnl": 64.71,
+        "roi": 0.0462,
+        "fav_bets": 0,
+        "fav_wins": 0,
+        "fav_wr": 0,
+        "fav_pnl": 0,
+        "dog_bets": 14,
+        "dog_wins": 9,
+        "dog_wr": 0.6429,
+        "dog_pnl": 64.71,
+        "monthly": {
+          "2025-04": {
+            "bets": 2,
+            "wins": 2,
+            "pnl": 119.04761904761904,
+            "fav_bets": 0,
+            "dog_bets": 2
+          },
+          "2025-05": {
+            "bets": 3,
+            "wins": 2,
+            "pnl": 21.11484021596381,
+            "fav_bets": 0,
+            "dog_bets": 3
+          },
+          "2025-06": {
+            "bets": 2,
+            "wins": 0,
+            "pnl": -200.0,
+            "fav_bets": 0,
+            "dog_bets": 2
+          },
+          "2025-07": {
+            "bets": 5,
+            "wins": 5,
+            "pnl": 324.5474706466905,
+            "fav_bets": 0,
+            "dog_bets": 5
+          },
+          "2025-08": {
+            "bets": 2,
+            "wins": 0,
+            "pnl": -200.0,
+            "fav_bets": 0,
+            "dog_bets": 2
+          }
+        }
+      }
+    },
+    "0.7": {
+      "2022": {
+        "total_bets": 22,
+        "total_wins": 13,
+        "win_rate": 0.5909,
+        "total_wagered": 2200,
+        "total_pnl": -71.78,
+        "roi": -0.0326,
+        "fav_bets": 0,
+        "fav_wins": 0,
+        "fav_wr": 0,
+        "fav_pnl": 0,
+        "dog_bets": 22,
+        "dog_wins": 13,
+        "dog_wr": 0.5909,
+        "dog_pnl": -71.78,
+        "monthly": {
+          "2022-04": {
+            "bets": 2,
+            "wins": 0,
+            "pnl": -200.0,
+            "fav_bets": 0,
+            "dog_bets": 2
+          },
+          "2022-05": {
+            "bets": 5,
+            "wins": 5,
+            "pnl": 302.4629236909939,
+            "fav_bets": 0,
+            "dog_bets": 5
+          },
+          "2022-06": {
+            "bets": 1,
+            "wins": 1,
+            "pnl": 47.61904761904761,
+            "fav_bets": 0,
+            "dog_bets": 1
+          },
+          "2022-07": {
+            "bets": 6,
+            "wins": 2,
+            "pnl": -269.19335904745935,
+            "fav_bets": 0,
+            "dog_bets": 6
+          },
+          "2022-08": {
+            "bets": 5,
+            "wins": 2,
+            "pnl": -133.42361863488625,
+            "fav_bets": 0,
+            "dog_bets": 5
+          },
+          "2022-09": {
+            "bets": 3,
+            "wins": 3,
+            "pnl": 180.75287284937832,
+            "fav_bets": 0,
+            "dog_bets": 3
+          }
+        }
+      },
+      "2023": {
+        "total_bets": 4,
+        "total_wins": 4,
+        "win_rate": 1.0,
+        "total_wagered": 400,
+        "total_pnl": 228.47,
+        "roi": 0.5712,
+        "fav_bets": 0,
+        "fav_wins": 0,
+        "fav_wr": 0,
+        "fav_pnl": 0,
+        "dog_bets": 4,
+        "dog_wins": 4,
+        "dog_wr": 1.0,
+        "dog_pnl": 228.47,
+        "monthly": {
+          "2023-04": {
+            "bets": 1,
+            "wins": 1,
+            "pnl": 54.94505494505495,
+            "fav_bets": 0,
+            "dog_bets": 1
+          },
+          "2023-05": {
+            "bets": 1,
+            "wins": 1,
+            "pnl": 70.4225352112676,
+            "fav_bets": 0,
+            "dog_bets": 1
+          },
+          "2023-08": {
+            "bets": 1,
+            "wins": 1,
+            "pnl": 51.02040816326531,
+            "fav_bets": 0,
+            "dog_bets": 1
+          },
+          "2023-09": {
+            "bets": 1,
+            "wins": 1,
+            "pnl": 52.083333333333336,
+            "fav_bets": 0,
+            "dog_bets": 1
+          }
+        }
+      },
+      "2024": {
+        "total_bets": 2,
+        "total_wins": 0,
+        "win_rate": 0.0,
+        "total_wagered": 200,
+        "total_pnl": -200,
+        "roi": -1.0,
+        "fav_bets": 0,
+        "fav_wins": 0,
+        "fav_wr": 0,
+        "fav_pnl": 0,
+        "dog_bets": 2,
+        "dog_wins": 0,
+        "dog_wr": 0.0,
+        "dog_pnl": -200,
+        "monthly": {
+          "2024-07": {
+            "bets": 1,
+            "wins": 0,
+            "pnl": -100.0,
+            "fav_bets": 0,
+            "dog_bets": 1
+          },
+          "2024-08": {
+            "bets": 1,
+            "wins": 0,
+            "pnl": -100.0,
+            "fav_bets": 0,
+            "dog_bets": 1
+          }
+        }
+      },
+      "2025": {
+        "total_bets": 2,
+        "total_wins": 2,
+        "win_rate": 1.0,
+        "total_wagered": 200,
+        "total_pnl": 129.87,
+        "roi": 0.6494,
+        "fav_bets": 0,
+        "fav_wins": 0,
+        "fav_wr": 0,
+        "fav_pnl": 0,
+        "dog_bets": 2,
+        "dog_wins": 2,
+        "dog_wr": 1.0,
+        "dog_pnl": 129.87,
+        "monthly": {
+          "2025-07": {
+            "bets": 2,
+            "wins": 2,
+            "pnl": 129.87012987012986,
+            "fav_bets": 0,
+            "dog_bets": 2
+          }
+        }
+      }
+    }
+  },
+  "sample_bets": [
+    {
+      "season": 2022,
+      "date": "2022-04-07",
+      "month": 4,
+      "home": "LAA",
+      "away": "HOU",
+      "fav_team": "LAA",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "HOU",
+      "spread_used": 1.5,
+      "odds_used": -188,
+      "prob": 0.42282028841798,
+      "actual_fav_covers": 0,
+      "won": true,
+      "profit": 53.191489361702125,
+      "score": "1-3"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-07",
+      "month": 4,
+      "home": "ATL",
+      "away": "CIN",
+      "fav_team": "ATL",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "CIN",
+      "spread_used": 1.5,
+      "odds_used": -140,
+      "prob": 0.3362547112128887,
+      "actual_fav_covers": 0,
+      "won": true,
+      "profit": 71.42857142857143,
+      "score": "3-6"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-07",
+      "month": 4,
+      "home": "CHC",
+      "away": "MIL",
+      "fav_team": "MIL",
+      "fav_is_home": false,
+      "bet_side": "underdog",
+      "team_bet": "CHC",
+      "spread_used": 1.5,
+      "odds_used": -110,
+      "prob": 0.4208971425036813,
+      "actual_fav_covers": 0,
+      "won": true,
+      "profit": 90.9090909090909,
+      "score": "5-4"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-08",
+      "month": 4,
+      "home": "LAA",
+      "away": "HOU",
+      "fav_team": "HOU",
+      "fav_is_home": false,
+      "bet_side": "underdog",
+      "team_bet": "LAA",
+      "spread_used": 1.5,
+      "odds_used": -210,
+      "prob": 0.39372080131008536,
+      "actual_fav_covers": 1,
+      "won": false,
+      "profit": -100,
+      "score": "6-13"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-08",
+      "month": 4,
+      "home": "PHI",
+      "away": "OAK",
+      "fav_team": "PHI",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "OAK",
+      "spread_used": 1.5,
+      "odds_used": -120,
+      "prob": 0.3791802633387176,
+      "actual_fav_covers": 1,
+      "won": false,
+      "profit": -100,
+      "score": "9-5"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-08",
+      "month": 4,
+      "home": "ATL",
+      "away": "CIN",
+      "fav_team": "ATL",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "CIN",
+      "spread_used": 1.5,
+      "odds_used": -118,
+      "prob": 0.3252606146968439,
+      "actual_fav_covers": 0,
+      "won": true,
+      "profit": 84.7457627118644,
+      "score": "7-6"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-09",
+      "month": 4,
+      "home": "LAA",
+      "away": "HOU",
+      "fav_team": "HOU",
+      "fav_is_home": false,
+      "bet_side": "underdog",
+      "team_bet": "LAA",
+      "spread_used": 1.5,
+      "odds_used": -188,
+      "prob": 0.4043213722639419,
+      "actual_fav_covers": 0,
+      "won": true,
+      "profit": 53.191489361702125,
+      "score": "2-0"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-09",
+      "month": 4,
+      "home": "PHI",
+      "away": "OAK",
+      "fav_team": "PHI",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "OAK",
+      "spread_used": 1.5,
+      "odds_used": -118,
+      "prob": 0.3308120814570593,
+      "actual_fav_covers": 1,
+      "won": false,
+      "profit": -100,
+      "score": "4-2"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-09",
+      "month": 4,
+      "home": "NYY",
+      "away": "BOS",
+      "fav_team": "NYY",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "BOS",
+      "spread_used": 1.5,
+      "odds_used": -140,
+      "prob": 0.42066426005687363,
+      "actual_fav_covers": 1,
+      "won": false,
+      "profit": -100,
+      "score": "4-2"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-10",
+      "month": 4,
+      "home": "LAA",
+      "away": "HOU",
+      "fav_team": "HOU",
+      "fav_is_home": false,
+      "bet_side": "underdog",
+      "team_bet": "LAA",
+      "spread_used": 1.5,
+      "odds_used": -188,
+      "prob": 0.4212964524880588,
+      "actual_fav_covers": 1,
+      "won": false,
+      "profit": -100,
+      "score": "1-4"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-10",
+      "month": 4,
+      "home": "PHI",
+      "away": "OAK",
+      "fav_team": "PHI",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "OAK",
+      "spread_used": 1.5,
+      "odds_used": -113,
+      "prob": 0.38125353048323385,
+      "actual_fav_covers": 0,
+      "won": true,
+      "profit": 88.49557522123894,
+      "score": "1-4"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-10",
+      "month": 4,
+      "home": "NYY",
+      "away": "BOS",
+      "fav_team": "NYY",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "BOS",
+      "spread_used": 1.5,
+      "odds_used": -184,
+      "prob": 0.3936227142734943,
+      "actual_fav_covers": 0,
+      "won": true,
+      "profit": 54.347826086956516,
+      "score": "3-4"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-11",
+      "month": 4,
+      "home": "NYY",
+      "away": "TOR",
+      "fav_team": "NYY",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "TOR",
+      "spread_used": 1.5,
+      "odds_used": -215,
+      "prob": 0.37889920560903007,
+      "actual_fav_covers": 0,
+      "won": true,
+      "profit": 46.51162790697674,
+      "score": "0-3"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-11",
+      "month": 4,
+      "home": "PHI",
+      "away": "NYM",
+      "fav_team": "PHI",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "NYM",
+      "spread_used": 1.5,
+      "odds_used": -180,
+      "prob": 0.37831850301429,
+      "actual_fav_covers": 0,
+      "won": true,
+      "profit": 55.55555555555556,
+      "score": "5-4"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-11",
+      "month": 4,
+      "home": "MIN",
+      "away": "SEA",
+      "fav_team": "MIN",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "SEA",
+      "spread_used": 1.5,
+      "odds_used": -182,
+      "prob": 0.4003249993281059,
+      "actual_fav_covers": 1,
+      "won": false,
+      "profit": -100,
+      "score": "4-0"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-12",
+      "month": 4,
+      "home": "LAA",
+      "away": "MIA",
+      "fav_team": "LAA",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "MIA",
+      "spread_used": 1.5,
+      "odds_used": -160,
+      "prob": 0.40434284812507415,
+      "actual_fav_covers": 0,
+      "won": true,
+      "profit": 62.5,
+      "score": "4-3"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-12",
+      "month": 4,
+      "home": "NYY",
+      "away": "TOR",
+      "fav_team": "NYY",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "TOR",
+      "spread_used": 1.5,
+      "odds_used": -184,
+      "prob": 0.2894057840186824,
+      "actual_fav_covers": 1,
+      "won": false,
+      "profit": -100,
+      "score": "4-0"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-12",
+      "month": 4,
+      "home": "PHI",
+      "away": "NYM",
+      "fav_team": "PHI",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "NYM",
+      "spread_used": 1.5,
+      "odds_used": -170,
+      "prob": 0.4249303281129288,
+      "actual_fav_covers": 0,
+      "won": true,
+      "profit": 58.82352941176471,
+      "score": "0-2"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-13",
+      "month": 4,
+      "home": "NYY",
+      "away": "TOR",
+      "fav_team": "NYY",
+      "fav_is_home": true,
+      "bet_side": "underdog",
+      "team_bet": "TOR",
+      "spread_used": 1.5,
+      "odds_used": -146,
+      "prob": 0.33005410331702995,
+      "actual_fav_covers": 0,
+      "won": true,
+      "profit": 68.4931506849315,
+      "score": "4-6"
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-13",
+      "month": 4,
+      "home": "PHI",
+      "away": "NYM",
+      "fav_team": "NYM",
+      "fav_is_home": false,
+      "bet_side": "underdog",
+      "team_bet": "PHI",
+      "spread_used": 1.5,
+      "odds_used": -156,
+      "prob": 0.39607954779341203,
+      "actual_fav_covers": 1,
+      "won": false,
+      "profit": -100,
+      "score": "6-9"
+    }
+  ],
+  "baseline_comparison": {
+    "random_bettor_roi": -0.045,
+    "model_roi": 0.0002,
+    "edge_over_random_pct": 4.5
+  }
+}

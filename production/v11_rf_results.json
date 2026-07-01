@@ -1,0 +1,470 @@
+{
+  "model": "V11 Random Forest",
+  "date_trained": "2026-03-25",
+  "best_params": {
+    "max_depth": null,
+    "min_samples_leaf": 20,
+    "n_estimators": 200
+  },
+  "features": [
+    "bullpen_diff",
+    "pythag_diff",
+    "umpire_adj",
+    "park_factor",
+    "rest_diff",
+    "starter_fip_diff",
+    "starter_home_away_split",
+    "tto_bullpen_interaction",
+    "cluster_luck_home",
+    "cluster_luck_away",
+    "month",
+    "home_team_ops"
+  ],
+  "feature_importances": {
+    "bullpen_diff": 0.097942,
+    "pythag_diff": 0.278561,
+    "umpire_adj": 0.139526,
+    "park_factor": 0.059112,
+    "rest_diff": 0.0084,
+    "starter_fip_diff": 0.035267,
+    "starter_home_away_split": 0.071188,
+    "tto_bullpen_interaction": 0.003158,
+    "cluster_luck_home": 0.067724,
+    "cluster_luck_away": 0.107822,
+    "month": 0.051257,
+    "home_team_ops": 0.080043
+  },
+  "feature_importances_ranked": [
+    {
+      "rank": 1,
+      "feature": "pythag_diff",
+      "importance": 0.278561,
+      "suggested_weight_30scale": 30.0
+    },
+    {
+      "rank": 2,
+      "feature": "umpire_adj",
+      "importance": 0.139526,
+      "suggested_weight_30scale": 15.0
+    },
+    {
+      "rank": 3,
+      "feature": "cluster_luck_away",
+      "importance": 0.107822,
+      "suggested_weight_30scale": 11.6
+    },
+    {
+      "rank": 4,
+      "feature": "bullpen_diff",
+      "importance": 0.097942,
+      "suggested_weight_30scale": 10.5
+    },
+    {
+      "rank": 5,
+      "feature": "home_team_ops",
+      "importance": 0.080043,
+      "suggested_weight_30scale": 8.6
+    },
+    {
+      "rank": 6,
+      "feature": "starter_home_away_split",
+      "importance": 0.071188,
+      "suggested_weight_30scale": 7.7
+    },
+    {
+      "rank": 7,
+      "feature": "cluster_luck_home",
+      "importance": 0.067724,
+      "suggested_weight_30scale": 7.3
+    },
+    {
+      "rank": 8,
+      "feature": "park_factor",
+      "importance": 0.059112,
+      "suggested_weight_30scale": 6.4
+    },
+    {
+      "rank": 9,
+      "feature": "month",
+      "importance": 0.051257,
+      "suggested_weight_30scale": 5.5
+    },
+    {
+      "rank": 10,
+      "feature": "starter_fip_diff",
+      "importance": 0.035267,
+      "suggested_weight_30scale": 3.8
+    },
+    {
+      "rank": 11,
+      "feature": "rest_diff",
+      "importance": 0.0084,
+      "suggested_weight_30scale": 0.9
+    },
+    {
+      "rank": 12,
+      "feature": "tto_bullpen_interaction",
+      "importance": 0.003158,
+      "suggested_weight_30scale": 0.3
+    }
+  ],
+  "accuracy": {
+    "train_cv": 0.5952,
+    "validation_2024": 0.6009,
+    "test_2025": 0.5896
+  },
+  "threshold_analysis": [
+    {
+      "threshold": 0.55,
+      "seasons": {
+        "2024": {
+          "home_bets": 481,
+          "away_bets": 980,
+          "total_bets": 1461,
+          "wins": 940,
+          "win_rate": 0.6434,
+          "roi": 0.3022
+        },
+        "2025": {
+          "home_bets": 446,
+          "away_bets": 1035,
+          "total_bets": 1481,
+          "wins": 932,
+          "win_rate": 0.6293,
+          "roi": 0.2426
+        }
+      },
+      "total_bets": 2942,
+      "total_wins": 1872,
+      "overall_win_rate": 0.6363
+    },
+    {
+      "threshold": 0.58,
+      "seasons": {
+        "2024": {
+          "home_bets": 294,
+          "away_bets": 695,
+          "total_bets": 989,
+          "wins": 665,
+          "win_rate": 0.6724,
+          "roi": 0.3591
+        },
+        "2025": {
+          "home_bets": 257,
+          "away_bets": 711,
+          "total_bets": 968,
+          "wins": 632,
+          "win_rate": 0.6529,
+          "roi": 0.2951
+        }
+      },
+      "total_bets": 1957,
+      "total_wins": 1297,
+      "overall_win_rate": 0.6627
+    },
+    {
+      "threshold": 0.6,
+      "seasons": {
+        "2024": {
+          "home_bets": 211,
+          "away_bets": 517,
+          "total_bets": 728,
+          "wins": 504,
+          "win_rate": 0.6923,
+          "roi": 0.3989
+        },
+        "2025": {
+          "home_bets": 174,
+          "away_bets": 535,
+          "total_bets": 709,
+          "wins": 467,
+          "win_rate": 0.6587,
+          "roi": 0.3026
+        }
+      },
+      "total_bets": 1437,
+      "total_wins": 971,
+      "overall_win_rate": 0.6757
+    },
+    {
+      "threshold": 0.63,
+      "seasons": {
+        "2024": {
+          "home_bets": 108,
+          "away_bets": 293,
+          "total_bets": 401,
+          "wins": 291,
+          "win_rate": 0.7257,
+          "roi": 0.4646
+        },
+        "2025": {
+          "home_bets": 91,
+          "away_bets": 283,
+          "total_bets": 374,
+          "wins": 252,
+          "win_rate": 0.6738,
+          "roi": 0.3387
+        }
+      },
+      "total_bets": 775,
+      "total_wins": 543,
+      "overall_win_rate": 0.7006
+    },
+    {
+      "threshold": 0.65,
+      "seasons": {
+        "2024": {
+          "home_bets": 68,
+          "away_bets": 188,
+          "total_bets": 256,
+          "wins": 181,
+          "win_rate": 0.707,
+          "roi": 0.4302
+        },
+        "2025": {
+          "home_bets": 66,
+          "away_bets": 185,
+          "total_bets": 251,
+          "wins": 170,
+          "win_rate": 0.6773,
+          "roi": 0.35
+        }
+      },
+      "total_bets": 507,
+      "total_wins": 351,
+      "overall_win_rate": 0.6923
+    },
+    {
+      "threshold": 0.68,
+      "seasons": {
+        "2024": {
+          "home_bets": 27,
+          "away_bets": 62,
+          "total_bets": 89,
+          "wins": 61,
+          "win_rate": 0.6854,
+          "roi": 0.375
+        },
+        "2025": {
+          "home_bets": 36,
+          "away_bets": 74,
+          "total_bets": 110,
+          "wins": 74,
+          "win_rate": 0.6727,
+          "roi": 0.3545
+        }
+      },
+      "total_bets": 199,
+      "total_wins": 135,
+      "overall_win_rate": 0.6784
+    },
+    {
+      "threshold": 0.7,
+      "seasons": {
+        "2024": {
+          "home_bets": 9,
+          "away_bets": 31,
+          "total_bets": 40,
+          "wins": 30,
+          "win_rate": 0.75,
+          "roi": 0.5116
+        },
+        "2025": {
+          "home_bets": 16,
+          "away_bets": 26,
+          "total_bets": 42,
+          "wins": 32,
+          "win_rate": 0.7619,
+          "roi": 0.5573
+        }
+      },
+      "total_bets": 82,
+      "total_wins": 62,
+      "overall_win_rate": 0.7561
+    }
+  ],
+  "best_threshold": 0.63,
+  "walk_forward": {
+    "2022": {
+      "total_bets": 398,
+      "total_wins": 272,
+      "win_rate": 0.6834,
+      "pnl": 11463.72,
+      "roi": 0.36,
+      "monthly": {
+        "2022-04": {
+          "bets": 20,
+          "wins": 14,
+          "pnl": 515.0422873792679
+        },
+        "2022-05": {
+          "bets": 75,
+          "wins": 47,
+          "pnl": 1758.5986338957696
+        },
+        "2022-06": {
+          "bets": 53,
+          "wins": 28,
+          "pnl": 214.20531958300933
+        },
+        "2022-07": {
+          "bets": 74,
+          "wins": 54,
+          "pnl": 2584.3801584740113
+        },
+        "2022-08": {
+          "bets": 86,
+          "wins": 62,
+          "pnl": 2804.2768995427336
+        },
+        "2022-09": {
+          "bets": 77,
+          "wins": 59,
+          "pnl": 3367.2338650766533
+        },
+        "2022-10": {
+          "bets": 13,
+          "wins": 8,
+          "pnl": 219.9809743990072
+        }
+      }
+    },
+    "2023": {
+      "total_bets": 336,
+      "total_wins": 237,
+      "win_rate": 0.7054,
+      "pnl": 11173.05,
+      "roi": 0.4157,
+      "monthly": {
+        "2023-03": {
+          "bets": 1,
+          "wins": 1,
+          "pnl": 72.72727272727272
+        },
+        "2023-04": {
+          "bets": 27,
+          "wins": 19,
+          "pnl": 909.3476166139039
+        },
+        "2023-05": {
+          "bets": 48,
+          "wins": 35,
+          "pnl": 1617.4985297379255
+        },
+        "2023-06": {
+          "bets": 46,
+          "wins": 33,
+          "pnl": 1492.2198172849755
+        },
+        "2023-07": {
+          "bets": 65,
+          "wins": 41,
+          "pnl": 1211.6846057060077
+        },
+        "2023-08": {
+          "bets": 73,
+          "wins": 51,
+          "pnl": 2373.1740875021987
+        },
+        "2023-09": {
+          "bets": 73,
+          "wins": 55,
+          "pnl": 3423.6748133996534
+        },
+        "2023-10": {
+          "bets": 3,
+          "wins": 2,
+          "pnl": 72.72727272727272
+        }
+      }
+    },
+    "2024": {
+      "total_bets": 334,
+      "total_wins": 240,
+      "win_rate": 0.7186,
+      "pnl": 11892.51,
+      "roi": 0.4451,
+      "monthly": {
+        "2024-03": {
+          "bets": 2,
+          "wins": 2,
+          "pnl": 145.45454545454544
+        },
+        "2024-04": {
+          "bets": 29,
+          "wins": 20,
+          "pnl": 996.3961633138106
+        },
+        "2024-05": {
+          "bets": 62,
+          "wins": 44,
+          "pnl": 2006.8232529724146
+        },
+        "2024-06": {
+          "bets": 61,
+          "wins": 40,
+          "pnl": 1612.0279250745793
+        },
+        "2024-07": {
+          "bets": 58,
+          "wins": 43,
+          "pnl": 2344.7959768147584
+        },
+        "2024-08": {
+          "bets": 70,
+          "wins": 53,
+          "pnl": 2795.1777492438355
+        },
+        "2024-09": {
+          "bets": 52,
+          "wins": 38,
+          "pnl": 1991.8384783586027
+        }
+      }
+    },
+    "2025": {
+      "total_bets": 367,
+      "total_wins": 249,
+      "win_rate": 0.6785,
+      "pnl": 10126.87,
+      "roi": 0.3449,
+      "monthly": {
+        "2025-03": {
+          "bets": 9,
+          "wins": 5,
+          "pnl": 101.22998405103668
+        },
+        "2025-04": {
+          "bets": 30,
+          "wins": 21,
+          "pnl": 983.6536511677087
+        },
+        "2025-05": {
+          "bets": 70,
+          "wins": 44,
+          "pnl": 1329.7447642429224
+        },
+        "2025-06": {
+          "bets": 62,
+          "wins": 36,
+          "pnl": 759.7674286073557
+        },
+        "2025-07": {
+          "bets": 58,
+          "wins": 37,
+          "pnl": 1386.8633003261846
+        },
+        "2025-08": {
+          "bets": 81,
+          "wins": 65,
+          "pnl": 3863.795294208556
+        },
+        "2025-09": {
+          "bets": 57,
+          "wins": 41,
+          "pnl": 1701.8181818181822
+        }
+      }
+    }
+  }
+}

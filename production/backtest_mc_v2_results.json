@@ -1,0 +1,148 @@
+{
+  "generated": "2026-06-07T12:34:25.228417",
+  "data_range": "2026-05-01 to 2026-05-25",
+  "n_games": 339,
+  "n_days": 25,
+  "totals_analysis": {
+    "n_games": 337,
+    "avg_projected": 10.212743620178042,
+    "avg_actual": 8.329376854599406,
+    "avg_diff": -1.883366765578635,
+    "median_diff": -2.3595000000000006,
+    "stdev_diff": 4.230989952537765,
+    "under_rate": 0.7002967359050445,
+    "over_rate": 0.2997032640949555,
+    "push_rate": 0.0,
+    "under_count": 236,
+    "over_count": 101,
+    "implied_rpg": 4.164688427299703,
+    "rpg_correction_needed": -0.3353115727002969,
+    "bucket_low_proj_actual_avg": 6.88,
+    "bucket_mid_proj_actual_avg": 8.215909090909092,
+    "bucket_high_proj_actual_avg": 9.162162162162161,
+    "bucket_low_proj_n": 50,
+    "bucket_mid_proj_n": 176,
+    "bucket_high_proj_n": 111
+  },
+  "ml_calibration": {
+    "50-53%": {
+      "n": 107,
+      "correct": 51,
+      "accuracy": 0.4766355140186916,
+      "breakeven_needed": 0.5238
+    },
+    "53-55%": {
+      "n": 80,
+      "correct": 45,
+      "accuracy": 0.5625,
+      "breakeven_needed": 0.5238
+    },
+    "55-60%": {
+      "n": 111,
+      "correct": 55,
+      "accuracy": 0.4954954954954955,
+      "breakeven_needed": 0.5238
+    },
+    "60-65%": {
+      "n": 34,
+      "correct": 23,
+      "accuracy": 0.6764705882352942,
+      "breakeven_needed": 0.5238
+    },
+    "65%+": {
+      "n": 7,
+      "correct": 4,
+      "accuracy": 0.5714285714285714,
+      "breakeven_needed": 0.5238
+    },
+    "60%+": {
+      "n": 41,
+      "correct": 27,
+      "accuracy": 0.6585365853658537,
+      "breakeven_needed": 0.5238
+    },
+    "OVERALL": {
+      "n": 339,
+      "correct": 178,
+      "accuracy": 0.5250737463126843
+    }
+  },
+  "rl_analysis": {
+    "n": 100,
+    "correct": 38,
+    "accuracy": 0.38,
+    "breakeven_needed": 0.5238,
+    "edge": -0.14380000000000004,
+    "margin_analysis": {
+      "margin_4+": {
+        "n": 38,
+        "covered": 23,
+        "cover_rate": 0.6052631578947368
+      },
+      "margin_0-1": {
+        "n": 29,
+        "covered": 0,
+        "cover_rate": 0.0
+      },
+      "margin_2": {
+        "n": 14,
+        "covered": 8,
+        "cover_rate": 0.5714285714285714
+      },
+      "margin_3": {
+        "n": 19,
+        "covered": 7,
+        "cover_rate": 0.3684210526315789
+      }
+    }
+  },
+  "weekly_trend": [
+    {
+      "week": 1,
+      "start_date": "2026-05-01",
+      "n_days": 7,
+      "ml_games": 95,
+      "ml_correct": 57,
+      "ml_accuracy": 0.6
+    },
+    {
+      "week": 2,
+      "start_date": "2026-05-08",
+      "n_days": 7,
+      "ml_games": 92,
+      "ml_correct": 47,
+      "ml_accuracy": 0.5108695652173914
+    },
+    {
+      "week": 3,
+      "start_date": "2026-05-15",
+      "n_days": 7,
+      "ml_games": 95,
+      "ml_correct": 43,
+      "ml_accuracy": 0.45263157894736844
+    },
+    {
+      "week": 4,
+      "start_date": "2026-05-22",
+      "n_days": 4,
+      "ml_games": 57,
+      "ml_correct": 31,
+      "ml_accuracy": 0.543859649122807
+    }
+  ],
+  "v2_recommended_params": {
+    "LEAGUE_AVG_RPG": 4.165,
+    "RPG_CORRECTION": -1.883,
+    "TOTAL_CORRECTION": -1.883,
+    "N_SIMS": 50000,
+    "OVERDISPERSION": 1.6,
+    "MIN_CONFIDENCE_ML": 0.6,
+    "BET_RUN_LINES": false,
+    "BET_OVERS_RAW": false,
+    "rationale": {
+      "LEAGUE_AVG_RPG": "Calibrated from 337 games: avg actual 8.33 / 2 = 4.165",
+      "MIN_CONFIDENCE_ML": "60%+ bucket accuracy = 0.6585365853658537 (41 games)",
+      "BET_RUN_LINES": "RL accuracy was 38% vs 52.4% breakeven \u2014 deeply negative EV"
+    }
+  }
+}

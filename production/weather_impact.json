@@ -1,0 +1,190 @@
+{
+  "description": "Weather impact on MLB run lines",
+  "source": "Monthly run analysis from merged data + Open-Meteo validation",
+  "domed_parks": {
+    "Tropicana Field": "fixed",
+    "loanDepot Park": "retractable",
+    "Minute Maid Park": "retractable",
+    "Globe Life Field": "retractable",
+    "T-Mobile Park": "retractable",
+    "Chase Field": "retractable",
+    "American Family Field": "retractable",
+    "Rogers Centre": "retractable"
+  },
+  "park_coordinates": {
+    "Yankee Stadium": [
+      40.829,
+      -73.926
+    ],
+    "Citi Field": [
+      40.757,
+      -73.846
+    ],
+    "Fenway Park": [
+      42.346,
+      -71.097
+    ],
+    "Wrigley Field": [
+      41.948,
+      -87.656
+    ],
+    "Guaranteed Rate Field": [
+      41.83,
+      -87.634
+    ],
+    "Dodger Stadium": [
+      34.074,
+      -118.24
+    ],
+    "Oracle Park": [
+      37.778,
+      -122.389
+    ],
+    "Petco Park": [
+      32.707,
+      -117.157
+    ],
+    "Coors Field": [
+      39.756,
+      -104.994
+    ],
+    "Citizens Bank Park": [
+      39.906,
+      -75.166
+    ],
+    "PNC Park": [
+      40.447,
+      -80.006
+    ],
+    "Progressive Field": [
+      41.496,
+      -81.685
+    ],
+    "Comerica Park": [
+      42.339,
+      -83.049
+    ],
+    "Target Field": [
+      44.982,
+      -93.278
+    ],
+    "Busch Stadium": [
+      38.623,
+      -90.193
+    ],
+    "Great American Ball Park": [
+      39.097,
+      -84.507
+    ],
+    "Kauffman Stadium": [
+      39.051,
+      -94.481
+    ],
+    "Truist Park": [
+      33.891,
+      -84.468
+    ],
+    "Nationals Park": [
+      38.873,
+      -77.008
+    ],
+    "Angel Stadium": [
+      33.8,
+      -117.883
+    ],
+    "T-Mobile Park": [
+      47.591,
+      -122.332
+    ],
+    "Oakland Coliseum": [
+      37.752,
+      -122.201
+    ],
+    "Tropicana Field": [
+      27.768,
+      -82.653
+    ],
+    "Minute Maid Park": [
+      29.757,
+      -95.355
+    ],
+    "Globe Life Field": [
+      32.747,
+      -97.084
+    ],
+    "Chase Field": [
+      33.446,
+      -112.067
+    ],
+    "Rogers Centre": [
+      43.641,
+      -79.389
+    ],
+    "loanDepot Park": [
+      25.778,
+      -80.22
+    ],
+    "American Family Field": [
+      43.028,
+      -87.971
+    ],
+    "Sutter Health Park": [
+      38.58,
+      -121.508
+    ]
+  },
+  "weather_api": "https://api.open-meteo.com/v1/forecast (free, no key)",
+  "historical_api": "https://archive-api.open-meteo.com/v1/archive",
+  "scoring_rules": {
+    "temp_below_50": -2.0,
+    "temp_50_60": -1.0,
+    "temp_60_80": 0.0,
+    "temp_above_80": 0.5,
+    "wind_out_15plus": 1.5,
+    "wind_in_15plus": -1.5,
+    "high_humidity_80plus": 0.3,
+    "dome_override": 0.0
+  },
+  "monthly_validation": {
+    "4": {
+      "games": 1486,
+      "avg_runs": 8.7,
+      "home_cover_pct": 35.6
+    },
+    "5": {
+      "games": 1637,
+      "avg_runs": 8.85,
+      "home_cover_pct": 34.6
+    },
+    "6": {
+      "games": 1565,
+      "avg_runs": 9.1,
+      "home_cover_pct": 36.4
+    },
+    "7": {
+      "games": 1467,
+      "avg_runs": 9.18,
+      "home_cover_pct": 35.2
+    },
+    "8": {
+      "games": 1641,
+      "avg_runs": 9.13,
+      "home_cover_pct": 35.0
+    },
+    "9": {
+      "games": 1527,
+      "avg_runs": 8.91,
+      "home_cover_pct": 33.3
+    },
+    "10": {
+      "games": 93,
+      "avg_runs": 8.4,
+      "home_cover_pct": 43.0
+    },
+    "3": {
+      "games": 96,
+      "avg_runs": 9.36,
+      "home_cover_pct": 33.3
+    }
+  }
+}

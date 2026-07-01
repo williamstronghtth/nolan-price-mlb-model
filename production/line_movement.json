@@ -1,0 +1,17 @@
+{
+  "description": "Line movement / sharp money analysis",
+  "source": "SBR odds dataset (opening vs closing lines), 2021-2025",
+  "total_games_analyzed": 11298,
+  "key_findings": {
+    "reverse_line_movement": "When line moves against the favorite, track the sharp side",
+    "run_line_movement": "RL odds shifts of 20+ points are predictive",
+    "total_movement": "When total drops 0.5+, sharp money is on under"
+  },
+  "scoring_rules": {
+    "sharp_agrees_with_model": "+1.5 points (sharp money confirms our pick)",
+    "sharp_disagrees_with_model": "-2.0 points (sharp money says we're wrong \u2014 caution)",
+    "no_movement": "0.0 points",
+    "big_rl_move_our_direction": "+1.0 points",
+    "big_rl_move_against_us": "-1.5 points"
+  }
+}

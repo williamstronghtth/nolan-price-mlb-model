@@ -1,0 +1,6 @@
+{
+  "model": "Sharp Dog Predictor \u2014 Two Tier",
+  "date": "2026-03-26",
+  "tier1_threshold": "Score >= 8.0 (predicts \u22653% movement)",
+  "tier2_threshold": "Score >= 6.0 (predicts \u22652% movement)"
+}

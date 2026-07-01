@@ -1,0 +1,339 @@
+{
+  "model": "V15 \u2014 Umpire-Core Honest Model",
+  "date": "2026-03-26",
+  "validated_signals": {
+    "umpire": "56-60% at all thresholds \u2014 ONLY confirmed signal",
+    "bullpen": "52% at 20%+ gap \u2014 marginal boost only",
+    "sharp": "52.7% at extreme \u2014 marginal boost only",
+    "pythagorean": "46% \u2014 ANTI-predictive, removed",
+    "fip": "48-49% \u2014 no edge, removed",
+    "tto": "47-48% \u2014 no edge, removed",
+    "lineup_ops": "48-49% \u2014 no edge, removed",
+    "park": "49-51% \u2014 no edge, removed"
+  },
+  "configs": [
+    {
+      "name": "Ump>=0.10, boosts>=0, max2/day",
+      "bets": 314,
+      "wr": 0.5987,
+      "roi": 0.1309,
+      "pnl": 4110.18
+    },
+    {
+      "name": "Ump>=0.10, boosts>=0, max3/day",
+      "bets": 324,
+      "wr": 0.5957,
+      "roi": 0.1241,
+      "pnl": 4020.75
+    },
+    {
+      "name": "Ump>=0.03, boosts>=1, max3/day",
+      "bets": 163,
+      "wr": 0.5951,
+      "roi": 0.1639,
+      "pnl": 2671.27
+    },
+    {
+      "name": "Ump>=0.10, boosts>=0, max1/day",
+      "bets": 243,
+      "wr": 0.5926,
+      "roi": 0.1188,
+      "pnl": 2886.04
+    },
+    {
+      "name": "Ump>=0.03, boosts>=1, max2/day",
+      "bets": 158,
+      "wr": 0.5886,
+      "roi": 0.1557,
+      "pnl": 2459.43
+    },
+    {
+      "name": "Ump>=0.03, boosts>=0, max3/day",
+      "bets": 1474,
+      "wr": 0.5821,
+      "roi": 0.0992,
+      "pnl": 14619.9
+    },
+    {
+      "name": "Ump>=0.08, boosts>=0, max3/day",
+      "bets": 568,
+      "wr": 0.5792,
+      "roi": 0.0969,
+      "pnl": 5501.11
+    },
+    {
+      "name": "Ump>=0.06, boosts>=0, max3/day",
+      "bets": 1088,
+      "wr": 0.5754,
+      "roi": 0.0917,
+      "pnl": 9978.22
+    },
+    {
+      "name": "Ump>=0.04, boosts>=0, max3/day",
+      "bets": 1424,
+      "wr": 0.5744,
+      "roi": 0.0876,
+      "pnl": 12468.53
+    },
+    {
+      "name": "Ump>=0.02, boosts>=0, max3/day",
+      "bets": 1537,
+      "wr": 0.5732,
+      "roi": 0.0829,
+      "pnl": 12748.86
+    },
+    {
+      "name": "Ump>=0.05, boosts>=0, max3/day",
+      "bets": 1317,
+      "wr": 0.5725,
+      "roi": 0.0866,
+      "pnl": 11400.69
+    },
+    {
+      "name": "Ump>=0.03, boosts>=0, max2/day",
+      "bets": 1012,
+      "wr": 0.5721,
+      "roi": 0.0786,
+      "pnl": 7952.0
+    },
+    {
+      "name": "Ump>=0.04, boosts>=1, max3/day",
+      "bets": 142,
+      "wr": 0.5704,
+      "roi": 0.1334,
+      "pnl": 1894.35
+    },
+    {
+      "name": "Ump>=0.06, boosts>=0, max2/day",
+      "bets": 853,
+      "wr": 0.5698,
+      "roi": 0.0797,
+      "pnl": 6796.59
+    },
+    {
+      "name": "Ump>=0.02, boosts>=1, max3/day",
+      "bets": 230,
+      "wr": 0.5696,
+      "roi": 0.1029,
+      "pnl": 2367.2
+    }
+  ],
+  "profitable": [
+    {
+      "name": "Ump>=0.10, boosts>=0, max2/day",
+      "bets": 314,
+      "wr": 0.5987,
+      "roi": 0.1309
+    },
+    {
+      "name": "Ump>=0.10, boosts>=0, max3/day",
+      "bets": 324,
+      "wr": 0.5957,
+      "roi": 0.1241
+    },
+    {
+      "name": "Ump>=0.03, boosts>=1, max3/day",
+      "bets": 163,
+      "wr": 0.5951,
+      "roi": 0.1639
+    },
+    {
+      "name": "Ump>=0.10, boosts>=0, max1/day",
+      "bets": 243,
+      "wr": 0.5926,
+      "roi": 0.1188
+    },
+    {
+      "name": "Ump>=0.03, boosts>=1, max2/day",
+      "bets": 158,
+      "wr": 0.5886,
+      "roi": 0.1557
+    },
+    {
+      "name": "Ump>=0.03, boosts>=0, max3/day",
+      "bets": 1474,
+      "wr": 0.5821,
+      "roi": 0.0992
+    },
+    {
+      "name": "Ump>=0.08, boosts>=0, max3/day",
+      "bets": 568,
+      "wr": 0.5792,
+      "roi": 0.0969
+    },
+    {
+      "name": "Ump>=0.06, boosts>=0, max3/day",
+      "bets": 1088,
+      "wr": 0.5754,
+      "roi": 0.0917
+    },
+    {
+      "name": "Ump>=0.04, boosts>=0, max3/day",
+      "bets": 1424,
+      "wr": 0.5744,
+      "roi": 0.0876
+    },
+    {
+      "name": "Ump>=0.02, boosts>=0, max3/day",
+      "bets": 1537,
+      "wr": 0.5732,
+      "roi": 0.0829
+    },
+    {
+      "name": "Ump>=0.05, boosts>=0, max3/day",
+      "bets": 1317,
+      "wr": 0.5725,
+      "roi": 0.0866
+    },
+    {
+      "name": "Ump>=0.03, boosts>=0, max2/day",
+      "bets": 1012,
+      "wr": 0.5721,
+      "roi": 0.0786
+    },
+    {
+      "name": "Ump>=0.04, boosts>=1, max3/day",
+      "bets": 142,
+      "wr": 0.5704,
+      "roi": 0.1334
+    },
+    {
+      "name": "Ump>=0.06, boosts>=0, max2/day",
+      "bets": 853,
+      "wr": 0.5698,
+      "roi": 0.0797
+    },
+    {
+      "name": "Ump>=0.02, boosts>=1, max3/day",
+      "bets": 230,
+      "wr": 0.5696,
+      "roi": 0.1029
+    },
+    {
+      "name": "Ump>=0.04, boosts>=1, max2/day",
+      "bets": 139,
+      "wr": 0.5683,
+      "roi": 0.1325
+    },
+    {
+      "name": "Ump>=0.04, boosts>=0, max2/day",
+      "bets": 993,
+      "wr": 0.568,
+      "roi": 0.0747
+    },
+    {
+      "name": "Ump>=0.05, boosts>=0, max2/day",
+      "bets": 953,
+      "wr": 0.5666,
+      "roi": 0.0722
+    },
+    {
+      "name": "Ump>=0.06, boosts>=1, max2/day",
+      "bets": 85,
+      "wr": 0.5647,
+      "roi": 0.1474
+    },
+    {
+      "name": "Ump>=0.02, boosts>=0, max2/day",
+      "bets": 1035,
+      "wr": 0.5643,
+      "roi": 0.0623
+    },
+    {
+      "name": "Ump>=0.02, boosts>=1, max2/day",
+      "bets": 218,
+      "wr": 0.5642,
+      "roi": 0.1008
+    },
+    {
+      "name": "Ump>=0.06, boosts>=1, max3/day",
+      "bets": 87,
+      "wr": 0.5632,
+      "roi": 0.1482
+    },
+    {
+      "name": "Ump>=0.05, boosts>=1, max2/day",
+      "bets": 112,
+      "wr": 0.5625,
+      "roi": 0.1243
+    },
+    {
+      "name": "Ump>=0.05, boosts>=1, max3/day",
+      "bets": 114,
+      "wr": 0.5614,
+      "roi": 0.1252
+    },
+    {
+      "name": "Ump>=0.08, boosts>=0, max2/day",
+      "bets": 513,
+      "wr": 0.5614,
+      "roi": 0.0681
+    },
+    {
+      "name": "Ump>=0.03, boosts>=1, max1/day",
+      "bets": 134,
+      "wr": 0.5597,
+      "roi": 0.1041
+    },
+    {
+      "name": "Ump>=0.08, boosts>=0, max1/day",
+      "bets": 353,
+      "wr": 0.5524,
+      "roi": 0.0519
+    },
+    {
+      "name": "Ump>=0.02, boosts>=1, max1/day",
+      "bets": 177,
+      "wr": 0.548,
+      "roi": 0.0671
+    },
+    {
+      "name": "Ump>=0.06, boosts>=1, max1/day",
+      "bets": 74,
+      "wr": 0.5405,
+      "roi": 0.0983
+    },
+    {
+      "name": "Ump>=0.04, boosts>=1, max1/day",
+      "bets": 117,
+      "wr": 0.5385,
+      "roi": 0.0783
+    },
+    {
+      "name": "Ump>=0.06, boosts>=0, max1/day",
+      "bets": 470,
+      "wr": 0.5383,
+      "roi": 0.0277
+    },
+    {
+      "name": "Ump>=0.03, boosts>=0, max1/day",
+      "bets": 514,
+      "wr": 0.537,
+      "roi": 0.0283
+    },
+    {
+      "name": "Ump>=0.04, boosts>=0, max1/day",
+      "bets": 512,
+      "wr": 0.5332,
+      "roi": 0.0234
+    },
+    {
+      "name": "Ump>=0.05, boosts>=0, max1/day",
+      "bets": 503,
+      "wr": 0.5328,
+      "roi": 0.0187
+    },
+    {
+      "name": "Ump>=0.02, boosts>=0, max1/day",
+      "bets": 521,
+      "wr": 0.5317,
+      "roi": 0.0164
+    },
+    {
+      "name": "Ump>=0.05, boosts>=1, max1/day",
+      "bets": 98,
+      "wr": 0.5306,
+      "roi": 0.0517
+    }
+  ]
+}

@@ -1,0 +1,2653 @@
+{
+  "description": "Team lineup profiles \u2014 regulars, stars, handedness composition",
+  "source": "MLB Stats API, 2025 regular season",
+  "criteria": {
+    "regular": "100+ games played",
+    "key_player": "130+ games AND .720+ OPS",
+    "star": "130+ games AND .850+ OPS"
+  },
+  "total_regulars": 231,
+  "total_stars": 14,
+  "team_rosters": {
+    "ATH": {
+      "regulars": [
+        {
+          "name": "Lawrence Butler",
+          "pos": "RF",
+          "ops": 0.71,
+          "bat_hand": "L",
+          "games": 152,
+          "hr": 21,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Nick Kurtz",
+          "pos": "1B",
+          "ops": 1.002,
+          "bat_hand": "L",
+          "games": 117,
+          "hr": 36,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Shea Langeliers",
+          "pos": "C",
+          "ops": 0.861,
+          "bat_hand": "R",
+          "games": 123,
+          "hr": 31,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Brent Rooker",
+          "pos": "RF",
+          "ops": 0.814,
+          "bat_hand": "R",
+          "games": 162,
+          "hr": 30,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Max Schuemann",
+          "pos": "3B",
+          "ops": 0.568,
+          "bat_hand": "R",
+          "games": 101,
+          "hr": 2,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Tyler Soderstrom",
+          "pos": "LF",
+          "ops": 0.82,
+          "bat_hand": "L",
+          "games": 158,
+          "hr": 25,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Jacob Wilson",
+          "pos": "SS",
+          "ops": 0.799,
+          "bat_hand": "R",
+          "games": 125,
+          "hr": 13,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 7,
+      "n_key": 2,
+      "n_stars": 0,
+      "avg_regular_ops": 0.796,
+      "lineup_l_pct": 42.9,
+      "lineup_r_pct": 57.1,
+      "lineup_s_pct": 0.0
+    },
+    "PIT": {
+      "regulars": [
+        {
+          "name": "Oneil Cruz",
+          "pos": "CF",
+          "ops": 0.676,
+          "bat_hand": "L",
+          "games": 135,
+          "hr": 20,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Ke'Bryan Hayes",
+          "pos": "3B",
+          "ops": 0.569,
+          "bat_hand": "R",
+          "games": 100,
+          "hr": 2,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Spencer Horwitz",
+          "pos": "1B",
+          "ops": 0.787,
+          "bat_hand": "L",
+          "games": 108,
+          "hr": 11,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Andrew McCutchen",
+          "pos": "RF",
+          "ops": 0.7,
+          "bat_hand": "R",
+          "games": 135,
+          "hr": 13,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Tommy Pham",
+          "pos": "LF",
+          "ops": 0.7,
+          "bat_hand": "R",
+          "games": 120,
+          "hr": 10,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Bryan Reynolds",
+          "pos": "RF",
+          "ops": 0.72,
+          "bat_hand": "S",
+          "games": 154,
+          "hr": 16,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Jared Triolo",
+          "pos": "SS",
+          "ops": 0.667,
+          "bat_hand": "R",
+          "games": 107,
+          "hr": 7,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 7,
+      "n_key": 1,
+      "n_stars": 0,
+      "avg_regular_ops": 0.688,
+      "lineup_l_pct": 28.6,
+      "lineup_r_pct": 57.1,
+      "lineup_s_pct": 14.3
+    },
+    "SD": {
+      "regulars": [
+        {
+          "name": "Luis Arraez",
+          "pos": "1B",
+          "ops": 0.719,
+          "bat_hand": "L",
+          "games": 154,
+          "hr": 8,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Xander Bogaerts",
+          "pos": "SS",
+          "ops": 0.719,
+          "bat_hand": "R",
+          "games": 136,
+          "hr": 11,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Jake Cronenworth",
+          "pos": "2B",
+          "ops": 0.744,
+          "bat_hand": "L",
+          "games": 135,
+          "hr": 11,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Elias D\u00edaz",
+          "pos": "C",
+          "ops": 0.607,
+          "bat_hand": "R",
+          "games": 106,
+          "hr": 9,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Jose Iglesias",
+          "pos": "2B",
+          "ops": 0.592,
+          "bat_hand": "R",
+          "games": 112,
+          "hr": 3,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Manny Machado",
+          "pos": "3B",
+          "ops": 0.795,
+          "bat_hand": "R",
+          "games": 159,
+          "hr": 27,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Jackson Merrill",
+          "pos": "CF",
+          "ops": 0.774,
+          "bat_hand": "L",
+          "games": 115,
+          "hr": 16,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Gavin Sheets",
+          "pos": "LF",
+          "ops": 0.746,
+          "bat_hand": "L",
+          "games": 145,
+          "hr": 19,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Fernando Tatis Jr.",
+          "pos": "RF",
+          "ops": 0.814,
+          "bat_hand": "R",
+          "games": 155,
+          "hr": 25,
+          "is_star": false,
+          "is_key": true
+        }
+      ],
+      "n_regulars": 9,
+      "n_key": 4,
+      "n_stars": 0,
+      "avg_regular_ops": 0.723,
+      "lineup_l_pct": 44.4,
+      "lineup_r_pct": 55.6,
+      "lineup_s_pct": 0.0
+    },
+    "SEA": {
+      "regulars": [
+        {
+          "name": "Randy Arozarena",
+          "pos": "LF",
+          "ops": 0.76,
+          "bat_hand": "R",
+          "games": 160,
+          "hr": 27,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "J.P. Crawford",
+          "pos": "SS",
+          "ops": 0.722,
+          "bat_hand": "L",
+          "games": 157,
+          "hr": 12,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Jorge Polanco",
+          "pos": "2B",
+          "ops": 0.821,
+          "bat_hand": "S",
+          "games": 138,
+          "hr": 26,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Cal Raleigh",
+          "pos": "C",
+          "ops": 0.948,
+          "bat_hand": "S",
+          "games": 159,
+          "hr": 60,
+          "is_star": true,
+          "is_key": true
+        },
+        {
+          "name": "Julio Rodr\u00edguez",
+          "pos": "CF",
+          "ops": 0.798,
+          "bat_hand": "R",
+          "games": 160,
+          "hr": 32,
+          "is_star": false,
+          "is_key": true
+        }
+      ],
+      "n_regulars": 5,
+      "n_key": 5,
+      "n_stars": 1,
+      "avg_regular_ops": 0.81,
+      "lineup_l_pct": 20.0,
+      "lineup_r_pct": 40.0,
+      "lineup_s_pct": 40.0
+    },
+    "SF": {
+      "regulars": [
+        {
+          "name": "Willy Adames",
+          "pos": "SS",
+          "ops": 0.739,
+          "bat_hand": "R",
+          "games": 160,
+          "hr": 30,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Patrick Bailey",
+          "pos": "C",
+          "ops": 0.602,
+          "bat_hand": "S",
+          "games": 135,
+          "hr": 6,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Matt Chapman",
+          "pos": "3B",
+          "ops": 0.77,
+          "bat_hand": "R",
+          "games": 128,
+          "hr": 21,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Wilmer Flores",
+          "pos": "1B",
+          "ops": 0.686,
+          "bat_hand": "R",
+          "games": 125,
+          "hr": 16,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Jung Hoo Lee",
+          "pos": "CF",
+          "ops": 0.734,
+          "bat_hand": "L",
+          "games": 150,
+          "hr": 8,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Heliot Ramos",
+          "pos": "LF",
+          "ops": 0.728,
+          "bat_hand": "R",
+          "games": 157,
+          "hr": 21,
+          "is_star": false,
+          "is_key": true
+        }
+      ],
+      "n_regulars": 6,
+      "n_key": 3,
+      "n_stars": 0,
+      "avg_regular_ops": 0.71,
+      "lineup_l_pct": 16.7,
+      "lineup_r_pct": 66.7,
+      "lineup_s_pct": 16.7
+    },
+    "STL": {
+      "regulars": [
+        {
+          "name": "Nolan Arenado",
+          "pos": "3B",
+          "ops": 0.666,
+          "bat_hand": "R",
+          "games": 107,
+          "hr": 12,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Alec Burleson",
+          "pos": "1B",
+          "ops": 0.802,
+          "bat_hand": "L",
+          "games": 139,
+          "hr": 18,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Willson Contreras",
+          "pos": "1B",
+          "ops": 0.791,
+          "bat_hand": "R",
+          "games": 135,
+          "hr": 20,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Brendan Donovan",
+          "pos": "2B",
+          "ops": 0.775,
+          "bat_hand": "L",
+          "games": 118,
+          "hr": 10,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Nolan Gorman",
+          "pos": "2B",
+          "ops": 0.666,
+          "bat_hand": "L",
+          "games": 111,
+          "hr": 14,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Iv\u00e1n Herrera",
+          "pos": "C",
+          "ops": 0.837,
+          "bat_hand": "R",
+          "games": 107,
+          "hr": 19,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Lars Nootbaar",
+          "pos": "LF",
+          "ops": 0.686,
+          "bat_hand": "L",
+          "games": 135,
+          "hr": 13,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Pedro Pag\u00e9s",
+          "pos": "C",
+          "ops": 0.635,
+          "bat_hand": "R",
+          "games": 112,
+          "hr": 11,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Victor Scott II",
+          "pos": "CF",
+          "ops": 0.601,
+          "bat_hand": "L",
+          "games": 138,
+          "hr": 5,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Jordan Walker",
+          "pos": "RF",
+          "ops": 0.584,
+          "bat_hand": "R",
+          "games": 111,
+          "hr": 6,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Masyn Winn",
+          "pos": "SS",
+          "ops": 0.673,
+          "bat_hand": "R",
+          "games": 129,
+          "hr": 9,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 11,
+      "n_key": 2,
+      "n_stars": 0,
+      "avg_regular_ops": 0.701,
+      "lineup_l_pct": 45.5,
+      "lineup_r_pct": 54.5,
+      "lineup_s_pct": 0.0
+    },
+    "TB": {
+      "regulars": [
+        {
+          "name": "Jonathan Aranda",
+          "pos": "1B",
+          "ops": 0.882,
+          "bat_hand": "L",
+          "games": 106,
+          "hr": 14,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Junior Caminero",
+          "pos": "3B",
+          "ops": 0.846,
+          "bat_hand": "R",
+          "games": 154,
+          "hr": 45,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Yandy D\u00edaz",
+          "pos": "1B",
+          "ops": 0.848,
+          "bat_hand": "R",
+          "games": 150,
+          "hr": 25,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Brandon Lowe",
+          "pos": "2B",
+          "ops": 0.784,
+          "bat_hand": "L",
+          "games": 134,
+          "hr": 31,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Josh Lowe",
+          "pos": "RF",
+          "ops": 0.649,
+          "bat_hand": "L",
+          "games": 108,
+          "hr": 11,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Jake Mangum",
+          "pos": "LF",
+          "ops": 0.698,
+          "bat_hand": "S",
+          "games": 118,
+          "hr": 3,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Christopher Morel",
+          "pos": "LF",
+          "ops": 0.685,
+          "bat_hand": "R",
+          "games": 105,
+          "hr": 11,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Chandler Simpson",
+          "pos": "CF",
+          "ops": 0.671,
+          "bat_hand": "L",
+          "games": 109,
+          "hr": 0,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Taylor Walls",
+          "pos": "SS",
+          "ops": 0.599,
+          "bat_hand": "S",
+          "games": 101,
+          "hr": 4,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 9,
+      "n_key": 3,
+      "n_stars": 0,
+      "avg_regular_ops": 0.74,
+      "lineup_l_pct": 44.4,
+      "lineup_r_pct": 33.3,
+      "lineup_s_pct": 22.2
+    },
+    "TEX": {
+      "regulars": [
+        {
+          "name": "Jake Burger",
+          "pos": "1B",
+          "ops": 0.688,
+          "bat_hand": "R",
+          "games": 103,
+          "hr": 16,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Adolis Garc\u00eda",
+          "pos": "RF",
+          "ops": 0.665,
+          "bat_hand": "R",
+          "games": 135,
+          "hr": 19,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Jonah Heim",
+          "pos": "C",
+          "ops": 0.603,
+          "bat_hand": "S",
+          "games": 124,
+          "hr": 11,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Josh Jung",
+          "pos": "3B",
+          "ops": 0.684,
+          "bat_hand": "R",
+          "games": 131,
+          "hr": 14,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Wyatt Langford",
+          "pos": "LF",
+          "ops": 0.775,
+          "bat_hand": "R",
+          "games": 134,
+          "hr": 22,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Corey Seager",
+          "pos": "SS",
+          "ops": 0.86,
+          "bat_hand": "L",
+          "games": 102,
+          "hr": 21,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Marcus Semien",
+          "pos": "2B",
+          "ops": 0.669,
+          "bat_hand": "R",
+          "games": 127,
+          "hr": 15,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Josh Smith",
+          "pos": "SS",
+          "ops": 0.701,
+          "bat_hand": "L",
+          "games": 144,
+          "hr": 10,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 8,
+      "n_key": 1,
+      "n_stars": 0,
+      "avg_regular_ops": 0.706,
+      "lineup_l_pct": 25.0,
+      "lineup_r_pct": 62.5,
+      "lineup_s_pct": 12.5
+    },
+    "TOR": {
+      "regulars": [
+        {
+          "name": "Addison Barger",
+          "pos": "3B",
+          "ops": 0.755,
+          "bat_hand": "L",
+          "games": 135,
+          "hr": 21,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Bo Bichette",
+          "pos": "SS",
+          "ops": 0.84,
+          "bat_hand": "R",
+          "games": 139,
+          "hr": 18,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Ernie Clement",
+          "pos": "3B",
+          "ops": 0.711,
+          "bat_hand": "R",
+          "games": 157,
+          "hr": 9,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Ty France",
+          "pos": "1B",
+          "ops": 0.677,
+          "bat_hand": "R",
+          "games": 101,
+          "hr": 6,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Andr\u00e9s Gim\u00e9nez",
+          "pos": "2B",
+          "ops": 0.598,
+          "bat_hand": "L",
+          "games": 101,
+          "hr": 7,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Vladimir Guerrero Jr.",
+          "pos": "1B",
+          "ops": 0.848,
+          "bat_hand": "R",
+          "games": 156,
+          "hr": 23,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Alejandro Kirk",
+          "pos": "C",
+          "ops": 0.769,
+          "bat_hand": "R",
+          "games": 130,
+          "hr": 15,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Nathan Lukes",
+          "pos": "RF",
+          "ops": 0.73,
+          "bat_hand": "L",
+          "games": 135,
+          "hr": 12,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "George Springer",
+          "pos": "RF",
+          "ops": 0.959,
+          "bat_hand": "R",
+          "games": 140,
+          "hr": 32,
+          "is_star": true,
+          "is_key": true
+        },
+        {
+          "name": "Myles Straw",
+          "pos": "CF",
+          "ops": 0.68,
+          "bat_hand": "R",
+          "games": 137,
+          "hr": 4,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 10,
+      "n_key": 6,
+      "n_stars": 1,
+      "avg_regular_ops": 0.757,
+      "lineup_l_pct": 30.0,
+      "lineup_r_pct": 70.0,
+      "lineup_s_pct": 0.0
+    },
+    "MIN": {
+      "regulars": [
+        {
+          "name": "Byron Buxton",
+          "pos": "CF",
+          "ops": 0.878,
+          "bat_hand": "R",
+          "games": 126,
+          "hr": 35,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Ty France",
+          "pos": "1B",
+          "ops": 0.677,
+          "bat_hand": "R",
+          "games": 101,
+          "hr": 6,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Ryan Jeffers",
+          "pos": "C",
+          "ops": 0.753,
+          "bat_hand": "R",
+          "games": 119,
+          "hr": 9,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Trevor Larnach",
+          "pos": "RF",
+          "ops": 0.727,
+          "bat_hand": "L",
+          "games": 142,
+          "hr": 17,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Brooks Lee",
+          "pos": "3B",
+          "ops": 0.655,
+          "bat_hand": "S",
+          "games": 139,
+          "hr": 16,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Royce Lewis",
+          "pos": "3B",
+          "ops": 0.671,
+          "bat_hand": "R",
+          "games": 106,
+          "hr": 13,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Matt Wallner",
+          "pos": "RF",
+          "ops": 0.775,
+          "bat_hand": "L",
+          "games": 104,
+          "hr": 22,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 7,
+      "n_key": 1,
+      "n_stars": 0,
+      "avg_regular_ops": 0.734,
+      "lineup_l_pct": 28.6,
+      "lineup_r_pct": 57.1,
+      "lineup_s_pct": 14.3
+    },
+    "PHI": {
+      "regulars": [
+        {
+          "name": "Alec Bohm",
+          "pos": "3B",
+          "ops": 0.74,
+          "bat_hand": "R",
+          "games": 120,
+          "hr": 11,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Nick Castellanos",
+          "pos": "RF",
+          "ops": 0.694,
+          "bat_hand": "R",
+          "games": 147,
+          "hr": 17,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Bryce Harper",
+          "pos": "1B",
+          "ops": 0.844,
+          "bat_hand": "L",
+          "games": 132,
+          "hr": 27,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Max Kepler",
+          "pos": "LF",
+          "ops": 0.691,
+          "bat_hand": "L",
+          "games": 127,
+          "hr": 18,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Brandon Marsh",
+          "pos": "CF",
+          "ops": 0.785,
+          "bat_hand": "L",
+          "games": 133,
+          "hr": 11,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "J.T. Realmuto",
+          "pos": "C",
+          "ops": 0.699,
+          "bat_hand": "R",
+          "games": 134,
+          "hr": 12,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Kyle Schwarber",
+          "pos": "LF",
+          "ops": 0.928,
+          "bat_hand": "L",
+          "games": 162,
+          "hr": 56,
+          "is_star": true,
+          "is_key": true
+        },
+        {
+          "name": "Bryson Stott",
+          "pos": "2B",
+          "ops": 0.719,
+          "bat_hand": "L",
+          "games": 147,
+          "hr": 13,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Trea Turner",
+          "pos": "SS",
+          "ops": 0.812,
+          "bat_hand": "R",
+          "games": 141,
+          "hr": 15,
+          "is_star": false,
+          "is_key": true
+        }
+      ],
+      "n_regulars": 9,
+      "n_key": 4,
+      "n_stars": 1,
+      "avg_regular_ops": 0.768,
+      "lineup_l_pct": 55.6,
+      "lineup_r_pct": 44.4,
+      "lineup_s_pct": 0.0
+    },
+    "ATL": {
+      "regulars": [
+        {
+          "name": "Ozzie Albies",
+          "pos": "2B",
+          "ops": 0.671,
+          "bat_hand": "S",
+          "games": 157,
+          "hr": 16,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Nick Allen",
+          "pos": "SS",
+          "ops": 0.535,
+          "bat_hand": "R",
+          "games": 135,
+          "hr": 0,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Drake Baldwin",
+          "pos": "C",
+          "ops": 0.81,
+          "bat_hand": "L",
+          "games": 124,
+          "hr": 19,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Michael Harris II",
+          "pos": "CF",
+          "ops": 0.677,
+          "bat_hand": "L",
+          "games": 160,
+          "hr": 20,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Matt Olson",
+          "pos": "1B",
+          "ops": 0.85,
+          "bat_hand": "L",
+          "games": 162,
+          "hr": 29,
+          "is_star": true,
+          "is_key": true
+        },
+        {
+          "name": "Marcell Ozuna",
+          "pos": "DH",
+          "ops": 0.755,
+          "bat_hand": "R",
+          "games": 145,
+          "hr": 21,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Austin Riley",
+          "pos": "3B",
+          "ops": 0.737,
+          "bat_hand": "R",
+          "games": 102,
+          "hr": 16,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Eli White",
+          "pos": "RF",
+          "ops": 0.676,
+          "bat_hand": "R",
+          "games": 105,
+          "hr": 10,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 8,
+      "n_key": 2,
+      "n_stars": 1,
+      "avg_regular_ops": 0.714,
+      "lineup_l_pct": 37.5,
+      "lineup_r_pct": 50.0,
+      "lineup_s_pct": 12.5
+    },
+    "CWS": {
+      "regulars": [
+        {
+          "name": "Brooks Baldwin",
+          "pos": "LF",
+          "ops": 0.697,
+          "bat_hand": "S",
+          "games": 103,
+          "hr": 11,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Andrew Benintendi",
+          "pos": "LF",
+          "ops": 0.738,
+          "bat_hand": "L",
+          "games": 116,
+          "hr": 20,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Chase Meidroth",
+          "pos": "SS",
+          "ops": 0.649,
+          "bat_hand": "R",
+          "games": 122,
+          "hr": 5,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Edgar Quero",
+          "pos": "C",
+          "ops": 0.689,
+          "bat_hand": "S",
+          "games": 111,
+          "hr": 5,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Luis Robert Jr.",
+          "pos": "CF",
+          "ops": 0.661,
+          "bat_hand": "R",
+          "games": 110,
+          "hr": 14,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Lenyn Sosa",
+          "pos": "2B",
+          "ops": 0.727,
+          "bat_hand": "R",
+          "games": 140,
+          "hr": 22,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Michael A. Taylor",
+          "pos": "RF",
+          "ops": 0.625,
+          "bat_hand": "R",
+          "games": 134,
+          "hr": 9,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Miguel Vargas",
+          "pos": "3B",
+          "ops": 0.717,
+          "bat_hand": "R",
+          "games": 138,
+          "hr": 16,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 8,
+      "n_key": 1,
+      "n_stars": 0,
+      "avg_regular_ops": 0.688,
+      "lineup_l_pct": 12.5,
+      "lineup_r_pct": 62.5,
+      "lineup_s_pct": 25.0
+    },
+    "MIA": {
+      "regulars": [
+        {
+          "name": "Xavier Edwards",
+          "pos": "SS",
+          "ops": 0.696,
+          "bat_hand": "S",
+          "games": 139,
+          "hr": 3,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Liam Hicks",
+          "pos": "C",
+          "ops": 0.692,
+          "bat_hand": "L",
+          "games": 119,
+          "hr": 6,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Otto Lopez",
+          "pos": "2B",
+          "ops": 0.673,
+          "bat_hand": "R",
+          "games": 143,
+          "hr": 15,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Dane Myers",
+          "pos": "CF",
+          "ops": 0.617,
+          "bat_hand": "R",
+          "games": 106,
+          "hr": 6,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Agust\u00edn Ram\u00edrez",
+          "pos": "C",
+          "ops": 0.7,
+          "bat_hand": "R",
+          "games": 136,
+          "hr": 21,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Javier Sanoja",
+          "pos": "2B",
+          "ops": 0.683,
+          "bat_hand": "R",
+          "games": 120,
+          "hr": 6,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Kyle Stowers",
+          "pos": "LF",
+          "ops": 0.912,
+          "bat_hand": "L",
+          "games": 117,
+          "hr": 25,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Eric Wagaman",
+          "pos": "1B",
+          "ops": 0.674,
+          "bat_hand": "R",
+          "games": 140,
+          "hr": 9,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 8,
+      "n_key": 0,
+      "n_stars": 0,
+      "avg_regular_ops": 0.706,
+      "lineup_l_pct": 25.0,
+      "lineup_r_pct": 62.5,
+      "lineup_s_pct": 12.5
+    },
+    "NYY": {
+      "regulars": [
+        {
+          "name": "Cody Bellinger",
+          "pos": "LF",
+          "ops": 0.814,
+          "bat_hand": "L",
+          "games": 152,
+          "hr": 29,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Jazz Chisholm Jr.",
+          "pos": "2B",
+          "ops": 0.813,
+          "bat_hand": "L",
+          "games": 130,
+          "hr": 31,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Jasson Dom\u00ednguez",
+          "pos": "LF",
+          "ops": 0.719,
+          "bat_hand": "S",
+          "games": 123,
+          "hr": 10,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Paul Goldschmidt",
+          "pos": "1B",
+          "ops": 0.731,
+          "bat_hand": "R",
+          "games": 146,
+          "hr": 10,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Trent Grisham",
+          "pos": "CF",
+          "ops": 0.812,
+          "bat_hand": "L",
+          "games": 143,
+          "hr": 34,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Aaron Judge",
+          "pos": "RF",
+          "ops": 1.145,
+          "bat_hand": "R",
+          "games": 152,
+          "hr": 53,
+          "is_star": true,
+          "is_key": true
+        },
+        {
+          "name": "Ben Rice",
+          "pos": "1B",
+          "ops": 0.836,
+          "bat_hand": "L",
+          "games": 138,
+          "hr": 26,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Anthony Volpe",
+          "pos": "SS",
+          "ops": 0.663,
+          "bat_hand": "R",
+          "games": 153,
+          "hr": 19,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Austin Wells",
+          "pos": "C",
+          "ops": 0.711,
+          "bat_hand": "L",
+          "games": 126,
+          "hr": 21,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 9,
+      "n_key": 6,
+      "n_stars": 1,
+      "avg_regular_ops": 0.805,
+      "lineup_l_pct": 55.6,
+      "lineup_r_pct": 33.3,
+      "lineup_s_pct": 11.1
+    },
+    "MIL": {
+      "regulars": [
+        {
+          "name": "Jackson Chourio",
+          "pos": "CF",
+          "ops": 0.771,
+          "bat_hand": "R",
+          "games": 131,
+          "hr": 21,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Isaac Collins",
+          "pos": "LF",
+          "ops": 0.779,
+          "bat_hand": "S",
+          "games": 130,
+          "hr": 9,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "William Contreras",
+          "pos": "C",
+          "ops": 0.754,
+          "bat_hand": "R",
+          "games": 150,
+          "hr": 17,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Caleb Durbin",
+          "pos": "3B",
+          "ops": 0.721,
+          "bat_hand": "R",
+          "games": 136,
+          "hr": 11,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Sal Frelick",
+          "pos": "RF",
+          "ops": 0.756,
+          "bat_hand": "L",
+          "games": 142,
+          "hr": 12,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Joey Ortiz",
+          "pos": "SS",
+          "ops": 0.593,
+          "bat_hand": "R",
+          "games": 149,
+          "hr": 7,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Brice Turang",
+          "pos": "2B",
+          "ops": 0.794,
+          "bat_hand": "L",
+          "games": 156,
+          "hr": 18,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Christian Yelich",
+          "pos": "LF",
+          "ops": 0.795,
+          "bat_hand": "L",
+          "games": 150,
+          "hr": 29,
+          "is_star": false,
+          "is_key": true
+        }
+      ],
+      "n_regulars": 8,
+      "n_key": 7,
+      "n_stars": 0,
+      "avg_regular_ops": 0.745,
+      "lineup_l_pct": 37.5,
+      "lineup_r_pct": 50.0,
+      "lineup_s_pct": 12.5
+    },
+    "LAA": {
+      "regulars": [
+        {
+          "name": "Jo Adell",
+          "pos": "CF",
+          "ops": 0.778,
+          "bat_hand": "R",
+          "games": 152,
+          "hr": 37,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Zach Neto",
+          "pos": "SS",
+          "ops": 0.793,
+          "bat_hand": "R",
+          "games": 128,
+          "hr": 26,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Logan O'Hoppe",
+          "pos": "C",
+          "ops": 0.629,
+          "bat_hand": "R",
+          "games": 119,
+          "hr": 19,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Luis Rengifo",
+          "pos": "3B",
+          "ops": 0.622,
+          "bat_hand": "S",
+          "games": 147,
+          "hr": 9,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Nolan Schanuel",
+          "pos": "1B",
+          "ops": 0.742,
+          "bat_hand": "L",
+          "games": 132,
+          "hr": 12,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Mike Trout",
+          "pos": "RF",
+          "ops": 0.798,
+          "bat_hand": "R",
+          "games": 130,
+          "hr": 26,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Taylor Ward",
+          "pos": "LF",
+          "ops": 0.792,
+          "bat_hand": "R",
+          "games": 157,
+          "hr": 36,
+          "is_star": false,
+          "is_key": true
+        }
+      ],
+      "n_regulars": 7,
+      "n_key": 4,
+      "n_stars": 0,
+      "avg_regular_ops": 0.736,
+      "lineup_l_pct": 14.3,
+      "lineup_r_pct": 71.4,
+      "lineup_s_pct": 14.3
+    },
+    "AZ": {
+      "regulars": [
+        {
+          "name": "Corbin Carroll",
+          "pos": "RF",
+          "ops": 0.884,
+          "bat_hand": "L",
+          "games": 143,
+          "hr": 31,
+          "is_star": true,
+          "is_key": true
+        },
+        {
+          "name": "Lourdes Gurriel Jr.",
+          "pos": "LF",
+          "ops": 0.713,
+          "bat_hand": "R",
+          "games": 129,
+          "hr": 19,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Ketel Marte",
+          "pos": "2B",
+          "ops": 0.893,
+          "bat_hand": "S",
+          "games": 126,
+          "hr": 28,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Geraldo Perdomo",
+          "pos": "SS",
+          "ops": 0.851,
+          "bat_hand": "S",
+          "games": 161,
+          "hr": 20,
+          "is_star": true,
+          "is_key": true
+        },
+        {
+          "name": "Alek Thomas",
+          "pos": "CF",
+          "ops": 0.659,
+          "bat_hand": "L",
+          "games": 143,
+          "hr": 9,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 5,
+      "n_key": 2,
+      "n_stars": 2,
+      "avg_regular_ops": 0.8,
+      "lineup_l_pct": 40.0,
+      "lineup_r_pct": 20.0,
+      "lineup_s_pct": 40.0
+    },
+    "BAL": {
+      "regulars": [
+        {
+          "name": "Gunnar Henderson",
+          "pos": "SS",
+          "ops": 0.787,
+          "bat_hand": "L",
+          "games": 154,
+          "hr": 17,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Jackson Holliday",
+          "pos": "2B",
+          "ops": 0.689,
+          "bat_hand": "L",
+          "games": 149,
+          "hr": 17,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 2,
+      "n_key": 1,
+      "n_stars": 0,
+      "avg_regular_ops": 0.738,
+      "lineup_l_pct": 100.0,
+      "lineup_r_pct": 0.0,
+      "lineup_s_pct": 0.0
+    },
+    "BOS": {
+      "regulars": [
+        {
+          "name": "Wilyer Abreu",
+          "pos": "RF",
+          "ops": 0.786,
+          "bat_hand": "L",
+          "games": 115,
+          "hr": 22,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Alex Bregman",
+          "pos": "3B",
+          "ops": 0.822,
+          "bat_hand": "R",
+          "games": 114,
+          "hr": 18,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Jarren Duran",
+          "pos": "LF",
+          "ops": 0.774,
+          "bat_hand": "L",
+          "games": 157,
+          "hr": 16,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Nathaniel Lowe",
+          "pos": "1B",
+          "ops": 0.665,
+          "bat_hand": "L",
+          "games": 119,
+          "hr": 16,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Carlos Narv\u00e1ez",
+          "pos": "C",
+          "ops": 0.725,
+          "bat_hand": "R",
+          "games": 118,
+          "hr": 15,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Ceddanne Rafaela",
+          "pos": "CF",
+          "ops": 0.709,
+          "bat_hand": "R",
+          "games": 156,
+          "hr": 16,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Trevor Story",
+          "pos": "SS",
+          "ops": 0.741,
+          "bat_hand": "R",
+          "games": 157,
+          "hr": 25,
+          "is_star": false,
+          "is_key": true
+        }
+      ],
+      "n_regulars": 7,
+      "n_key": 2,
+      "n_stars": 0,
+      "avg_regular_ops": 0.746,
+      "lineup_l_pct": 42.9,
+      "lineup_r_pct": 57.1,
+      "lineup_s_pct": 0.0
+    },
+    "CHC": {
+      "regulars": [
+        {
+          "name": "Michael Busch",
+          "pos": "1B",
+          "ops": 0.866,
+          "bat_hand": "L",
+          "games": 155,
+          "hr": 34,
+          "is_star": true,
+          "is_key": true
+        },
+        {
+          "name": "Pete Crow-Armstrong",
+          "pos": "CF",
+          "ops": 0.768,
+          "bat_hand": "L",
+          "games": 157,
+          "hr": 31,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Ian Happ",
+          "pos": "LF",
+          "ops": 0.762,
+          "bat_hand": "S",
+          "games": 150,
+          "hr": 23,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Nico Hoerner",
+          "pos": "2B",
+          "ops": 0.739,
+          "bat_hand": "R",
+          "games": 156,
+          "hr": 7,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Carson Kelly",
+          "pos": "C",
+          "ops": 0.761,
+          "bat_hand": "R",
+          "games": 111,
+          "hr": 17,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Carlos Santana",
+          "pos": "1B",
+          "ops": 0.649,
+          "bat_hand": "S",
+          "games": 116,
+          "hr": 11,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Matt Shaw",
+          "pos": "3B",
+          "ops": 0.689,
+          "bat_hand": "R",
+          "games": 126,
+          "hr": 13,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Seiya Suzuki",
+          "pos": "RF",
+          "ops": 0.804,
+          "bat_hand": "R",
+          "games": 151,
+          "hr": 32,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Dansby Swanson",
+          "pos": "SS",
+          "ops": 0.717,
+          "bat_hand": "R",
+          "games": 159,
+          "hr": 24,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Kyle Tucker",
+          "pos": "RF",
+          "ops": 0.841,
+          "bat_hand": "L",
+          "games": 136,
+          "hr": 22,
+          "is_star": false,
+          "is_key": true
+        }
+      ],
+      "n_regulars": 10,
+      "n_key": 6,
+      "n_stars": 1,
+      "avg_regular_ops": 0.76,
+      "lineup_l_pct": 30.0,
+      "lineup_r_pct": 50.0,
+      "lineup_s_pct": 20.0
+    },
+    "CIN": {
+      "regulars": [
+        {
+          "name": "Elly De La Cruz",
+          "pos": "SS",
+          "ops": 0.776,
+          "bat_hand": "S",
+          "games": 162,
+          "hr": 22,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Santiago Espinal",
+          "pos": "3B",
+          "ops": 0.574,
+          "bat_hand": "R",
+          "games": 114,
+          "hr": 0,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "TJ Friedl",
+          "pos": "CF",
+          "ops": 0.742,
+          "bat_hand": "L",
+          "games": 152,
+          "hr": 14,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Ke'Bryan Hayes",
+          "pos": "3B",
+          "ops": 0.569,
+          "bat_hand": "R",
+          "games": 100,
+          "hr": 2,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Austin Hays",
+          "pos": "LF",
+          "ops": 0.768,
+          "bat_hand": "R",
+          "games": 103,
+          "hr": 15,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Gavin Lux",
+          "pos": "LF",
+          "ops": 0.724,
+          "bat_hand": "L",
+          "games": 140,
+          "hr": 5,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Matt McLain",
+          "pos": "2B",
+          "ops": 0.643,
+          "bat_hand": "R",
+          "games": 147,
+          "hr": 15,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Spencer Steer",
+          "pos": "1B",
+          "ops": 0.723,
+          "bat_hand": "R",
+          "games": 146,
+          "hr": 21,
+          "is_star": false,
+          "is_key": true
+        }
+      ],
+      "n_regulars": 8,
+      "n_key": 4,
+      "n_stars": 0,
+      "avg_regular_ops": 0.69,
+      "lineup_l_pct": 25.0,
+      "lineup_r_pct": 62.5,
+      "lineup_s_pct": 12.5
+    },
+    "CLE": {
+      "regulars": [
+        {
+          "name": "Gabriel Arias",
+          "pos": "SS",
+          "ops": 0.637,
+          "bat_hand": "R",
+          "games": 129,
+          "hr": 11,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Nolan Jones",
+          "pos": "RF",
+          "ops": 0.6,
+          "bat_hand": "L",
+          "games": 136,
+          "hr": 5,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Steven Kwan",
+          "pos": "LF",
+          "ops": 0.704,
+          "bat_hand": "L",
+          "games": 156,
+          "hr": 11,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Kyle Manzardo",
+          "pos": "1B",
+          "ops": 0.768,
+          "bat_hand": "L",
+          "games": 142,
+          "hr": 27,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Angel Mart\u00ednez",
+          "pos": "CF",
+          "ops": 0.628,
+          "bat_hand": "S",
+          "games": 139,
+          "hr": 11,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Bo Naylor",
+          "pos": "C",
+          "ops": 0.661,
+          "bat_hand": "L",
+          "games": 123,
+          "hr": 14,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Jos\u00e9 Ram\u00edrez",
+          "pos": "3B",
+          "ops": 0.863,
+          "bat_hand": "S",
+          "games": 158,
+          "hr": 30,
+          "is_star": true,
+          "is_key": true
+        },
+        {
+          "name": "Brayan Rocchio",
+          "pos": "SS",
+          "ops": 0.63,
+          "bat_hand": "S",
+          "games": 115,
+          "hr": 5,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Carlos Santana",
+          "pos": "1B",
+          "ops": 0.649,
+          "bat_hand": "S",
+          "games": 116,
+          "hr": 11,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Daniel Schneemann",
+          "pos": "2B",
+          "ops": 0.637,
+          "bat_hand": "L",
+          "games": 131,
+          "hr": 12,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 10,
+      "n_key": 2,
+      "n_stars": 1,
+      "avg_regular_ops": 0.678,
+      "lineup_l_pct": 50.0,
+      "lineup_r_pct": 10.0,
+      "lineup_s_pct": 40.0
+    },
+    "COL": {
+      "regulars": [
+        {
+          "name": "Jordan Beck",
+          "pos": "LF",
+          "ops": 0.733,
+          "bat_hand": "R",
+          "games": 148,
+          "hr": 16,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Brenton Doyle",
+          "pos": "CF",
+          "ops": 0.65,
+          "bat_hand": "R",
+          "games": 138,
+          "hr": 15,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Tyler Freeman",
+          "pos": "RF",
+          "ops": 0.715,
+          "bat_hand": "R",
+          "games": 110,
+          "hr": 2,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Hunter Goodman",
+          "pos": "C",
+          "ops": 0.843,
+          "bat_hand": "R",
+          "games": 144,
+          "hr": 31,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Mickey Moniak",
+          "pos": "RF",
+          "ops": 0.824,
+          "bat_hand": "L",
+          "games": 135,
+          "hr": 24,
+          "is_star": false,
+          "is_key": true
+        }
+      ],
+      "n_regulars": 5,
+      "n_key": 3,
+      "n_stars": 0,
+      "avg_regular_ops": 0.753,
+      "lineup_l_pct": 20.0,
+      "lineup_r_pct": 80.0,
+      "lineup_s_pct": 0.0
+    },
+    "DET": {
+      "regulars": [
+        {
+          "name": "Javier B\u00e1ez",
+          "pos": "CF",
+          "ops": 0.68,
+          "bat_hand": "R",
+          "games": 126,
+          "hr": 12,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Kerry Carpenter",
+          "pos": "RF",
+          "ops": 0.788,
+          "bat_hand": "L",
+          "games": 130,
+          "hr": 26,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Dillon Dingler",
+          "pos": "C",
+          "ops": 0.752,
+          "bat_hand": "R",
+          "games": 126,
+          "hr": 13,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Riley Greene",
+          "pos": "LF",
+          "ops": 0.806,
+          "bat_hand": "L",
+          "games": 157,
+          "hr": 36,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Colt Keith",
+          "pos": "2B",
+          "ops": 0.746,
+          "bat_hand": "L",
+          "games": 137,
+          "hr": 13,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Zach McKinstry",
+          "pos": "3B",
+          "ops": 0.771,
+          "bat_hand": "L",
+          "games": 144,
+          "hr": 12,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Wenceel P\u00e9rez",
+          "pos": "RF",
+          "ops": 0.738,
+          "bat_hand": "S",
+          "games": 100,
+          "hr": 13,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Trey Sweeney",
+          "pos": "SS",
+          "ops": 0.549,
+          "bat_hand": "L",
+          "games": 118,
+          "hr": 6,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Spencer Torkelson",
+          "pos": "1B",
+          "ops": 0.789,
+          "bat_hand": "R",
+          "games": 155,
+          "hr": 31,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Gleyber Torres",
+          "pos": "2B",
+          "ops": 0.745,
+          "bat_hand": "R",
+          "games": 145,
+          "hr": 16,
+          "is_star": false,
+          "is_key": true
+        }
+      ],
+      "n_regulars": 10,
+      "n_key": 6,
+      "n_stars": 0,
+      "avg_regular_ops": 0.736,
+      "lineup_l_pct": 50.0,
+      "lineup_r_pct": 40.0,
+      "lineup_s_pct": 10.0
+    },
+    "HOU": {
+      "regulars": [
+        {
+          "name": "Jose Altuve",
+          "pos": "LF",
+          "ops": 0.771,
+          "bat_hand": "R",
+          "games": 155,
+          "hr": 26,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Victor Caratini",
+          "pos": "C",
+          "ops": 0.728,
+          "bat_hand": "S",
+          "games": 114,
+          "hr": 12,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Yainer Diaz",
+          "pos": "C",
+          "ops": 0.701,
+          "bat_hand": "R",
+          "games": 143,
+          "hr": 20,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Mauricio Dub\u00f3n",
+          "pos": "2B",
+          "ops": 0.644,
+          "bat_hand": "R",
+          "games": 133,
+          "hr": 7,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Jake Meyers",
+          "pos": "CF",
+          "ops": 0.727,
+          "bat_hand": "R",
+          "games": 104,
+          "hr": 3,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Isaac Paredes",
+          "pos": "3B",
+          "ops": 0.81,
+          "bat_hand": "R",
+          "games": 102,
+          "hr": 20,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Jeremy Pe\u00f1a",
+          "pos": "SS",
+          "ops": 0.84,
+          "bat_hand": "R",
+          "games": 125,
+          "hr": 17,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Cam Smith",
+          "pos": "RF",
+          "ops": 0.67,
+          "bat_hand": "R",
+          "games": 134,
+          "hr": 9,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Christian Walker",
+          "pos": "1B",
+          "ops": 0.718,
+          "bat_hand": "R",
+          "games": 154,
+          "hr": 27,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 9,
+      "n_key": 1,
+      "n_stars": 0,
+      "avg_regular_ops": 0.734,
+      "lineup_l_pct": 0.0,
+      "lineup_r_pct": 88.9,
+      "lineup_s_pct": 11.1
+    },
+    "KC": {
+      "regulars": [
+        {
+          "name": "Maikel Garcia",
+          "pos": "3B",
+          "ops": 0.8,
+          "bat_hand": "R",
+          "games": 160,
+          "hr": 16,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Jonathan India",
+          "pos": "2B",
+          "ops": 0.669,
+          "bat_hand": "R",
+          "games": 136,
+          "hr": 9,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Kyle Isbel",
+          "pos": "CF",
+          "ops": 0.654,
+          "bat_hand": "L",
+          "games": 135,
+          "hr": 4,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Vinnie Pasquantino",
+          "pos": "1B",
+          "ops": 0.798,
+          "bat_hand": "L",
+          "games": 160,
+          "hr": 32,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Salvador Perez",
+          "pos": "C",
+          "ops": 0.73,
+          "bat_hand": "R",
+          "games": 155,
+          "hr": 30,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Bobby Witt Jr.",
+          "pos": "SS",
+          "ops": 0.852,
+          "bat_hand": "R",
+          "games": 157,
+          "hr": 23,
+          "is_star": true,
+          "is_key": true
+        }
+      ],
+      "n_regulars": 6,
+      "n_key": 4,
+      "n_stars": 1,
+      "avg_regular_ops": 0.751,
+      "lineup_l_pct": 33.3,
+      "lineup_r_pct": 66.7,
+      "lineup_s_pct": 0.0
+    },
+    "LAD": {
+      "regulars": [
+        {
+          "name": "Mookie Betts",
+          "pos": "SS",
+          "ops": 0.732,
+          "bat_hand": "R",
+          "games": 150,
+          "hr": 20,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Michael Conforto",
+          "pos": "LF",
+          "ops": 0.638,
+          "bat_hand": "L",
+          "games": 138,
+          "hr": 12,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Freddie Freeman",
+          "pos": "1B",
+          "ops": 0.869,
+          "bat_hand": "L",
+          "games": 147,
+          "hr": 24,
+          "is_star": true,
+          "is_key": true
+        },
+        {
+          "name": "Teoscar Hern\u00e1ndez",
+          "pos": "RF",
+          "ops": 0.738,
+          "bat_hand": "R",
+          "games": 134,
+          "hr": 25,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Max Muncy",
+          "pos": "3B",
+          "ops": 0.846,
+          "bat_hand": "L",
+          "games": 100,
+          "hr": 19,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Shohei Ohtani",
+          "pos": "TWP",
+          "ops": 1.014,
+          "bat_hand": "L",
+          "games": 158,
+          "hr": 55,
+          "is_star": true,
+          "is_key": true
+        },
+        {
+          "name": "Andy Pages",
+          "pos": "CF",
+          "ops": 0.774,
+          "bat_hand": "R",
+          "games": 156,
+          "hr": 27,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Miguel Rojas",
+          "pos": "2B",
+          "ops": 0.715,
+          "bat_hand": "R",
+          "games": 114,
+          "hr": 7,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Will Smith",
+          "pos": "C",
+          "ops": 0.901,
+          "bat_hand": "R",
+          "games": 110,
+          "hr": 17,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 9,
+      "n_key": 5,
+      "n_stars": 2,
+      "avg_regular_ops": 0.803,
+      "lineup_l_pct": 44.4,
+      "lineup_r_pct": 55.6,
+      "lineup_s_pct": 0.0
+    },
+    "WSH": {
+      "regulars": [
+        {
+          "name": "CJ Abrams",
+          "pos": "SS",
+          "ops": 0.748,
+          "bat_hand": "L",
+          "games": 144,
+          "hr": 19,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Josh Bell",
+          "pos": "1B",
+          "ops": 0.742,
+          "bat_hand": "S",
+          "games": 140,
+          "hr": 22,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Luis Garc\u00eda Jr.",
+          "pos": "2B",
+          "ops": 0.701,
+          "bat_hand": "L",
+          "games": 139,
+          "hr": 16,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Nathaniel Lowe",
+          "pos": "1B",
+          "ops": 0.665,
+          "bat_hand": "L",
+          "games": 119,
+          "hr": 16,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "James Wood",
+          "pos": "LF",
+          "ops": 0.825,
+          "bat_hand": "L",
+          "games": 157,
+          "hr": 31,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Jacob Young",
+          "pos": "CF",
+          "ops": 0.583,
+          "bat_hand": "R",
+          "games": 120,
+          "hr": 2,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 6,
+      "n_key": 3,
+      "n_stars": 0,
+      "avg_regular_ops": 0.711,
+      "lineup_l_pct": 66.7,
+      "lineup_r_pct": 16.7,
+      "lineup_s_pct": 16.7
+    },
+    "NYM": {
+      "regulars": [
+        {
+          "name": "Pete Alonso",
+          "pos": "1B",
+          "ops": 0.871,
+          "bat_hand": "R",
+          "games": 162,
+          "hr": 38,
+          "is_star": true,
+          "is_key": true
+        },
+        {
+          "name": "Brett Baty",
+          "pos": "3B",
+          "ops": 0.748,
+          "bat_hand": "L",
+          "games": 130,
+          "hr": 18,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Francisco Lindor",
+          "pos": "SS",
+          "ops": 0.812,
+          "bat_hand": "S",
+          "games": 160,
+          "hr": 31,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Jeff McNeil",
+          "pos": "2B",
+          "ops": 0.746,
+          "bat_hand": "L",
+          "games": 122,
+          "hr": 12,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Brandon Nimmo",
+          "pos": "LF",
+          "ops": 0.76,
+          "bat_hand": "L",
+          "games": 155,
+          "hr": 25,
+          "is_star": false,
+          "is_key": true
+        },
+        {
+          "name": "Juan Soto",
+          "pos": "RF",
+          "ops": 0.921,
+          "bat_hand": "L",
+          "games": 160,
+          "hr": 43,
+          "is_star": true,
+          "is_key": true
+        },
+        {
+          "name": "Tyrone Taylor",
+          "pos": "CF",
+          "ops": 0.598,
+          "bat_hand": "R",
+          "games": 113,
+          "hr": 2,
+          "is_star": false,
+          "is_key": false
+        },
+        {
+          "name": "Mark Vientos",
+          "pos": "3B",
+          "ops": 0.702,
+          "bat_hand": "R",
+          "games": 121,
+          "hr": 17,
+          "is_star": false,
+          "is_key": false
+        }
+      ],
+      "n_regulars": 8,
+      "n_key": 5,
+      "n_stars": 2,
+      "avg_regular_ops": 0.77,
+      "lineup_l_pct": 50.0,
+      "lineup_r_pct": 37.5,
+      "lineup_s_pct": 12.5
+    }
+  }
+}

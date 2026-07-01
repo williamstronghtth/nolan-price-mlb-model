@@ -1,0 +1,75 @@
+{
+  "version": "V12",
+  "features": [
+    "bullpen",
+    "pythag",
+    "umpire",
+    "park",
+    "rest",
+    "fip_diff",
+    "sp_split",
+    "tto",
+    "cl_home",
+    "cl_away",
+    "month",
+    "home_ops",
+    "ump_park",
+    "line_move",
+    "pythag_month"
+  ],
+  "n_features": 15,
+  "feature_importances": {
+    "bullpen": 0.10488802622690861,
+    "pythag": 0.130413152265417,
+    "umpire": 0.08535236605273329,
+    "park": 0.04004104882259149,
+    "rest": 0.0,
+    "fip_diff": 0.08604535707213024,
+    "sp_split": 0.07451940828688171,
+    "tto": 0.0,
+    "cl_home": 0.046358654276690545,
+    "cl_away": 0.06491623570881468,
+    "month": 0.031126607972936288,
+    "home_ops": 0.05075624767004473,
+    "ump_park": 0.06466336155692415,
+    "line_move": 0.0933111266150038,
+    "pythag_month": 0.12760840747292346
+  },
+  "season_results": {
+    "2022": {
+      "bets": 464,
+      "wins": 329,
+      "losses": 135,
+      "wr": 70.9,
+      "profit": 1165178986.62
+    },
+    "2023": {
+      "bets": 445,
+      "wins": 342,
+      "losses": 103,
+      "wr": 76.9,
+      "profit": 130486315062.98
+    },
+    "2024": {
+      "bets": 414,
+      "wins": 306,
+      "losses": 108,
+      "wr": 73.9,
+      "profit": 6259858973.98
+    },
+    "2025": {
+      "bets": 308,
+      "wins": 220,
+      "losses": 88,
+      "wr": 71.4,
+      "profit": 25730125.77
+    }
+  },
+  "total": {
+    "bets": 1631,
+    "wins": 1197,
+    "losses": 434,
+    "wr": 73.39,
+    "profit": 137937083149.35
+  }
+}

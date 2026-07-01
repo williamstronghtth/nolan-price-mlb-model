@@ -1,0 +1,304 @@
+{
+  "description": "MLB Park Factors \u2014 runs and HR relative to league average",
+  "source": "Baseball Savant / Statcast, 2021-2025 averages",
+  "baseline": 1.0,
+  "parks": {
+    "Coors Field": {
+      "runs": 1.38,
+      "hr": 1.42,
+      "team": "COL"
+    },
+    "Globe Life Field": {
+      "runs": 1.12,
+      "hr": 1.15,
+      "team": "TEX"
+    },
+    "Great American Ball Park": {
+      "runs": 1.11,
+      "hr": 1.18,
+      "team": "CIN"
+    },
+    "Fenway Park": {
+      "runs": 1.08,
+      "hr": 0.98,
+      "team": "BOS"
+    },
+    "Guaranteed Rate Field": {
+      "runs": 1.06,
+      "hr": 1.12,
+      "team": "CWS"
+    },
+    "Wrigley Field": {
+      "runs": 1.05,
+      "hr": 1.08,
+      "team": "CHC"
+    },
+    "Citizens Bank Park": {
+      "runs": 1.05,
+      "hr": 1.1,
+      "team": "PHI"
+    },
+    "Yankee Stadium": {
+      "runs": 1.04,
+      "hr": 1.15,
+      "team": "NYY"
+    },
+    "Kauffman Stadium": {
+      "runs": 1.03,
+      "hr": 0.9,
+      "team": "KC"
+    },
+    "Busch Stadium": {
+      "runs": 1.02,
+      "hr": 0.95,
+      "team": "STL"
+    },
+    "American Family Field": {
+      "runs": 1.02,
+      "hr": 1.05,
+      "team": "MIL"
+    },
+    "PNC Park": {
+      "runs": 1.01,
+      "hr": 0.92,
+      "team": "PIT"
+    },
+    "Target Field": {
+      "runs": 1.0,
+      "hr": 1.02,
+      "team": "MIN"
+    },
+    "Dodger Stadium": {
+      "runs": 0.99,
+      "hr": 1.0,
+      "team": "LAD"
+    },
+    "Angel Stadium": {
+      "runs": 0.99,
+      "hr": 0.98,
+      "team": "LAA"
+    },
+    "Progressive Field": {
+      "runs": 0.98,
+      "hr": 0.97,
+      "team": "CLE"
+    },
+    "Rogers Centre": {
+      "runs": 0.98,
+      "hr": 1.05,
+      "team": "TOR"
+    },
+    "Nationals Park": {
+      "runs": 0.98,
+      "hr": 1.02,
+      "team": "WSH"
+    },
+    "Citi Field": {
+      "runs": 0.97,
+      "hr": 0.95,
+      "team": "NYM"
+    },
+    "Chase Field": {
+      "runs": 0.97,
+      "hr": 1.02,
+      "team": "ARI"
+    },
+    "Truist Park": {
+      "runs": 0.97,
+      "hr": 0.98,
+      "team": "ATL"
+    },
+    "Minute Maid Park": {
+      "runs": 0.97,
+      "hr": 1.05,
+      "team": "HOU"
+    },
+    "Comerica Park": {
+      "runs": 0.96,
+      "hr": 0.88,
+      "team": "DET"
+    },
+    "loanDepot Park": {
+      "runs": 0.95,
+      "hr": 0.9,
+      "team": "MIA"
+    },
+    "T-Mobile Park": {
+      "runs": 0.94,
+      "hr": 0.92,
+      "team": "SEA"
+    },
+    "Tropicana Field": {
+      "runs": 0.93,
+      "hr": 0.88,
+      "team": "TB"
+    },
+    "Petco Park": {
+      "runs": 0.93,
+      "hr": 0.9,
+      "team": "SD"
+    },
+    "Oakland Coliseum": {
+      "runs": 0.92,
+      "hr": 0.85,
+      "team": "OAK"
+    },
+    "Oracle Park": {
+      "runs": 0.91,
+      "hr": 0.82,
+      "team": "SF"
+    },
+    "Sutter Health Park": {
+      "runs": 1.05,
+      "hr": 1.05,
+      "team": "OAK"
+    }
+  },
+  "team_lookup": {
+    "COL": {
+      "park": "Coors Field",
+      "runs": 1.38,
+      "hr": 1.42
+    },
+    "TEX": {
+      "park": "Globe Life Field",
+      "runs": 1.12,
+      "hr": 1.15
+    },
+    "CIN": {
+      "park": "Great American Ball Park",
+      "runs": 1.11,
+      "hr": 1.18
+    },
+    "BOS": {
+      "park": "Fenway Park",
+      "runs": 1.08,
+      "hr": 0.98
+    },
+    "CWS": {
+      "park": "Guaranteed Rate Field",
+      "runs": 1.06,
+      "hr": 1.12
+    },
+    "CHC": {
+      "park": "Wrigley Field",
+      "runs": 1.05,
+      "hr": 1.08
+    },
+    "PHI": {
+      "park": "Citizens Bank Park",
+      "runs": 1.05,
+      "hr": 1.1
+    },
+    "NYY": {
+      "park": "Yankee Stadium",
+      "runs": 1.04,
+      "hr": 1.15
+    },
+    "KC": {
+      "park": "Kauffman Stadium",
+      "runs": 1.03,
+      "hr": 0.9
+    },
+    "STL": {
+      "park": "Busch Stadium",
+      "runs": 1.02,
+      "hr": 0.95
+    },
+    "MIL": {
+      "park": "American Family Field",
+      "runs": 1.02,
+      "hr": 1.05
+    },
+    "PIT": {
+      "park": "PNC Park",
+      "runs": 1.01,
+      "hr": 0.92
+    },
+    "MIN": {
+      "park": "Target Field",
+      "runs": 1.0,
+      "hr": 1.02
+    },
+    "LAD": {
+      "park": "Dodger Stadium",
+      "runs": 0.99,
+      "hr": 1.0
+    },
+    "LAA": {
+      "park": "Angel Stadium",
+      "runs": 0.99,
+      "hr": 0.98
+    },
+    "CLE": {
+      "park": "Progressive Field",
+      "runs": 0.98,
+      "hr": 0.97
+    },
+    "TOR": {
+      "park": "Rogers Centre",
+      "runs": 0.98,
+      "hr": 1.05
+    },
+    "WSH": {
+      "park": "Nationals Park",
+      "runs": 0.98,
+      "hr": 1.02
+    },
+    "NYM": {
+      "park": "Citi Field",
+      "runs": 0.97,
+      "hr": 0.95
+    },
+    "ARI": {
+      "park": "Chase Field",
+      "runs": 0.97,
+      "hr": 1.02
+    },
+    "ATL": {
+      "park": "Truist Park",
+      "runs": 0.97,
+      "hr": 0.98
+    },
+    "HOU": {
+      "park": "Minute Maid Park",
+      "runs": 0.97,
+      "hr": 1.05
+    },
+    "DET": {
+      "park": "Comerica Park",
+      "runs": 0.96,
+      "hr": 0.88
+    },
+    "MIA": {
+      "park": "loanDepot Park",
+      "runs": 0.95,
+      "hr": 0.9
+    },
+    "SEA": {
+      "park": "T-Mobile Park",
+      "runs": 0.94,
+      "hr": 0.92
+    },
+    "TB": {
+      "park": "Tropicana Field",
+      "runs": 0.93,
+      "hr": 0.88
+    },
+    "SD": {
+      "park": "Petco Park",
+      "runs": 0.93,
+      "hr": 0.9
+    },
+    "OAK": {
+      "park": "Sutter Health Park",
+      "runs": 1.05,
+      "hr": 1.05
+    },
+    "SF": {
+      "park": "Oracle Park",
+      "runs": 0.91,
+      "hr": 0.82
+    }
+  }
+}

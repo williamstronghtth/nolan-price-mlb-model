@@ -1,0 +1,15 @@
+{
+  "version": "V10",
+  "description": "Unified composite score \u2014 6 features, equal weight",
+  "features": {
+    "bullpen": "Save % differential \u00d7 67 (strongest signal)",
+    "pythagorean": "Win expectation differential \u00d7 89",
+    "umpire": "HP umpire cover rate deviation from baseline \u00d7 100",
+    "park": "Park runs factor deviation \u00d7 -20",
+    "rest": "Rest day differential \u00d7 -1.2 (inverted, weak)",
+    "platoon": "Handedness matchup (near zero signal)"
+  },
+  "composite_formula": "(bullpen + pythag + umpire + park + rest + platoon) / 6",
+  "positive_means": "Home -1.5 favored",
+  "negative_means": "Away +1.5 favored"
+}

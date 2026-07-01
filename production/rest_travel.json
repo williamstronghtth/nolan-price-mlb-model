@@ -1,0 +1,111 @@
+{
+  "description": "Rest & Travel factors \u2014 impact on run line outcomes",
+  "source": "Derived from merged game data, 2021-2025",
+  "league_home_cover_rate": 0.3588,
+  "rest_analysis": {
+    "equal_rest": {
+      "games": 11171,
+      "home_covers": 4032,
+      "away_covers": 7139
+    },
+    "home_rest_1": {
+      "games": 10219,
+      "home_covers": 3682,
+      "away_covers": 6537
+    },
+    "away_rest_1": {
+      "games": 10273,
+      "home_covers": 3690,
+      "away_covers": 6583
+    },
+    "home_rest_2": {
+      "games": 1672,
+      "home_covers": 594,
+      "away_covers": 1078
+    },
+    "away_rest_2": {
+      "games": 1631,
+      "home_covers": 581,
+      "away_covers": 1050
+    },
+    "home_more_rest": {
+      "games": 504,
+      "home_covers": 163,
+      "away_covers": 341
+    },
+    "away_more_rest": {
+      "games": 449,
+      "home_covers": 158,
+      "away_covers": 291
+    },
+    "home_rest_3": {
+      "games": 86,
+      "home_covers": 22,
+      "away_covers": 64
+    },
+    "away_rest_3": {
+      "games": 71,
+      "home_covers": 25,
+      "away_covers": 46
+    },
+    "away_rest_4+": {
+      "games": 149,
+      "home_covers": 57,
+      "away_covers": 92
+    },
+    "home_rest_4+": {
+      "games": 147,
+      "home_covers": 55,
+      "away_covers": 92
+    }
+  },
+  "travel_analysis": {
+    "away_road_3-5": {
+      "games": 4753,
+      "home_covers": 1722,
+      "away_covers": 3031
+    },
+    "away_just_traveled": {
+      "games": 4002,
+      "home_covers": 1458,
+      "away_covers": 2544
+    },
+    "home_just_traveled": {
+      "games": 1956,
+      "home_covers": 712,
+      "away_covers": 1244
+    },
+    "home_long_stand_6+": {
+      "games": 1472,
+      "home_covers": 505,
+      "away_covers": 967
+    },
+    "away_long_road_6+": {
+      "games": 1657,
+      "home_covers": 582,
+      "away_covers": 1075
+    }
+  },
+  "fatigue_analysis": {
+    "home_much_more_fatigued": {
+      "games": 279,
+      "home_covers": 107,
+      "away_covers": 172
+    },
+    "away_much_more_fatigued": {
+      "games": 304,
+      "home_covers": 109,
+      "away_covers": 195
+    },
+    "home_7_in_7": {
+      "games": 246,
+      "home_covers": 94,
+      "away_covers": 152
+    },
+    "away_7_in_7": {
+      "games": 273,
+      "home_covers": 105,
+      "away_covers": 168
+    }
+  }
+}

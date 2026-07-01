@@ -1,0 +1,9 @@
+{
+  "model": "Side Model \u2014 Line Movement Prediction",
+  "date": "2026-03-26",
+  "best_config": "SIERA gap >= -0.5",
+  "dataset_size": 5971,
+  "predictions": 2197,
+  "roi": 0.0259,
+  "p_value": 0.0357
+}

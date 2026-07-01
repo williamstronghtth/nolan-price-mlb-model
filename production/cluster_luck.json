@@ -1,0 +1,294 @@
+{
+  "description": "Cluster luck \u2014 teams over/underperforming their hitting stats",
+  "source": "MLB Stats API batting stats + merged game data",
+  "theory": "Positive cluster luck = lucky, will regress. Negative = unlucky, will improve.",
+  "book_reference": "Book 4 (Trading Bases) Ch 2-3",
+  "cluster_luck_2025": {
+    "PIT": {
+      "actual_rs": 583,
+      "runs_created": 577.0,
+      "cluster_luck": 6.0,
+      "luck_per_game": 0.04,
+      "games": 162,
+      "obp": 0.305,
+      "slg": 0.35,
+      "ops": 0.655
+    },
+    "SD": {
+      "actual_rs": 702,
+      "runs_created": 684.0,
+      "cluster_luck": 18.0,
+      "luck_per_game": 0.11,
+      "games": 162,
+      "obp": 0.321,
+      "slg": 0.39,
+      "ops": 0.711
+    },
+    "SEA": {
+      "actual_rs": 766,
+      "runs_created": 745.0,
+      "cluster_luck": 21.0,
+      "luck_per_game": 0.13,
+      "games": 162,
+      "obp": 0.32,
+      "slg": 0.42,
+      "ops": 0.74
+    },
+    "SF": {
+      "actual_rs": 696,
+      "runs_created": 652.0,
+      "cluster_luck": 44.0,
+      "luck_per_game": 0.28,
+      "games": 161,
+      "obp": 0.311,
+      "slg": 0.386,
+      "ops": 0.697
+    },
+    "STL": {
+      "actual_rs": 689,
+      "runs_created": 650.0,
+      "cluster_luck": 39.0,
+      "luck_per_game": 0.24,
+      "games": 162,
+      "obp": 0.314,
+      "slg": 0.379,
+      "ops": 0.693
+    },
+    "TB": {
+      "actual_rs": 714,
+      "runs_created": 692.0,
+      "cluster_luck": 22.0,
+      "luck_per_game": 0.13,
+      "games": 162,
+      "obp": 0.313,
+      "slg": 0.401,
+      "ops": 0.714
+    },
+    "TEX": {
+      "actual_rs": 684,
+      "runs_created": 632.0,
+      "cluster_luck": 52.0,
+      "luck_per_game": 0.32,
+      "games": 162,
+      "obp": 0.302,
+      "slg": 0.381,
+      "ops": 0.683
+    },
+    "TOR": {
+      "actual_rs": 792,
+      "runs_created": 791.0,
+      "cluster_luck": 1.0,
+      "luck_per_game": 0.01,
+      "games": 161,
+      "obp": 0.333,
+      "slg": 0.427,
+      "ops": 0.76
+    },
+    "MIN": {
+      "actual_rs": 682,
+      "runs_created": 673.0,
+      "cluster_luck": 9.0,
+      "luck_per_game": 0.05,
+      "games": 161,
+      "obp": 0.31,
+      "slg": 0.397,
+      "ops": 0.707
+    },
+    "PHI": {
+      "actual_rs": 778,
+      "runs_created": 784.0,
+      "cluster_luck": -6.0,
+      "luck_per_game": -0.04,
+      "games": 162,
+      "obp": 0.328,
+      "slg": 0.431,
+      "ops": 0.759
+    },
+    "ATL": {
+      "actual_rs": 728,
+      "runs_created": 708.0,
+      "cluster_luck": 20.0,
+      "luck_per_game": 0.12,
+      "games": 163,
+      "obp": 0.32,
+      "slg": 0.399,
+      "ops": 0.719
+    },
+    "CWS": {
+      "actual_rs": 638,
+      "runs_created": 609.0,
+      "cluster_luck": 29.0,
+      "luck_per_game": 0.18,
+      "games": 159,
+      "obp": 0.302,
+      "slg": 0.373,
+      "ops": 0.675
+    },
+    "MIA": {
+      "actual_rs": 709,
+      "runs_created": 690.0,
+      "cluster_luck": 19.0,
+      "luck_per_game": 0.12,
+      "games": 162,
+      "obp": 0.314,
+      "slg": 0.393,
+      "ops": 0.707
+    },
+    "NYY": {
+      "actual_rs": 848,
+      "runs_created": 833.0,
+      "cluster_luck": 15.0,
+      "luck_per_game": 0.09,
+      "games": 161,
+      "obp": 0.332,
+      "slg": 0.455,
+      "ops": 0.787
+    },
+    "MIL": {
+      "actual_rs": 806,
+      "runs_created": 745.0,
+      "cluster_luck": 61.0,
+      "luck_per_game": 0.38,
+      "games": 162,
+      "obp": 0.332,
+      "slg": 0.403,
+      "ops": 0.735
+    },
+    "LAA": {
+      "actual_rs": 673,
+      "runs_created": 639.0,
+      "cluster_luck": 34.0,
+      "luck_per_game": 0.21,
+      "games": 162,
+      "obp": 0.298,
+      "slg": 0.397,
+      "ops": 0.695
+    },
+    "BAL": {
+      "actual_rs": 677,
+      "runs_created": 655.0,
+      "cluster_luck": 22.0,
+      "luck_per_game": 0.14,
+      "games": 162,
+      "obp": 0.305,
+      "slg": 0.394,
+      "ops": 0.699
+    },
+    "BOS": {
+      "actual_rs": 791,
+      "runs_created": 764.0,
+      "cluster_luck": 27.0,
+      "luck_per_game": 0.17,
+      "games": 163,
+      "obp": 0.324,
+      "slg": 0.421,
+      "ops": 0.745
+    },
+    "CHC": {
+      "actual_rs": 789,
+      "runs_created": 765.0,
+      "cluster_luck": 24.0,
+      "luck_per_game": 0.15,
+      "games": 160,
+      "obp": 0.32,
+      "slg": 0.43,
+      "ops": 0.75
+    },
+    "CIN": {
+      "actual_rs": 721,
+      "runs_created": 675.0,
+      "cluster_luck": 46.0,
+      "luck_per_game": 0.28,
+      "games": 164,
+      "obp": 0.315,
+      "slg": 0.391,
+      "ops": 0.706
+    },
+    "CLE": {
+      "actual_rs": 648,
+      "runs_created": 593.0,
+      "cluster_luck": 55.0,
+      "luck_per_game": 0.34,
+      "games": 163,
+      "obp": 0.296,
+      "slg": 0.373,
+      "ops": 0.669
+    },
+    "COL": {
+      "actual_rs": 597,
+      "runs_created": 615.0,
+      "cluster_luck": -18.0,
+      "luck_per_game": -0.11,
+      "games": 162,
+      "obp": 0.293,
+      "slg": 0.386,
+      "ops": 0.679
+    },
+    "DET": {
+      "actual_rs": 758,
+      "runs_created": 719.0,
+      "cluster_luck": 39.0,
+      "luck_per_game": 0.24,
+      "games": 162,
+      "obp": 0.316,
+      "slg": 0.413,
+      "ops": 0.729
+    },
+    "HOU": {
+      "actual_rs": 682,
+      "runs_created": 695.0,
+      "cluster_luck": -13.0,
+      "luck_per_game": -0.08,
+      "games": 161,
+      "obp": 0.315,
+      "slg": 0.399,
+      "ops": 0.714
+    },
+    "KC": {
+      "actual_rs": 651,
+      "runs_created": 670.0,
+      "cluster_luck": -19.0,
+      "luck_per_game": -0.12,
+      "games": 162,
+      "obp": 0.309,
+      "slg": 0.397,
+      "ops": 0.706
+    },
+    "LAD": {
+      "actual_rs": 815,
+      "runs_created": 797.0,
+      "cluster_luck": 18.0,
+      "luck_per_game": 0.11,
+      "games": 160,
+      "obp": 0.327,
+      "slg": 0.441,
+      "ops": 0.768
+    },
+    "WSH": {
+      "actual_rs": 687,
+      "runs_created": 646.0,
+      "cluster_luck": 41.0,
+      "luck_per_game": 0.25,
+      "games": 162,
+      "obp": 0.304,
+      "slg": 0.389,
+      "ops": 0.693
+    },
+    "NYM": {
+      "actual_rs": 766,
+      "runs_created": 767.0,
+      "cluster_luck": -1.0,
+      "luck_per_game": -0.01,
+      "games": 162,
+      "obp": 0.326,
+      "slg": 0.427,
+      "ops": 0.753
+    }
+  },
+  "scoring_rules": {
+    "team_very_lucky_2025": "-1.0 points (fade early 2026 \u2014 they'll regress)",
+    "team_very_unlucky_2025": "+1.0 points (back early 2026 \u2014 they'll improve)",
+    "opponent_running_hot_30g": "+0.5 points (fade their hot streak \u2014 regression coming)",
+    "opponent_running_cold_30g": "-0.5 points (they'll bounce back)"
+  }
+}

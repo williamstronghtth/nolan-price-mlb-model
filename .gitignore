@@ -1,0 +1,11 @@
+*.log
+*.tmp
+.env
+node_modules/
+__pycache__/
+*.pyc
+*.pkl
+*.pdf
+daily_picks/
+shadow_ledger/
+mc_fired/

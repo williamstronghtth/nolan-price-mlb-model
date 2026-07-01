@@ -1,0 +1,1010 @@
+{
+  "model": "V14b \u2014 Rule-Based Signal Stacking",
+  "date": "2026-03-25",
+  "approach": "Bet only when 2+ validated signals align in the same direction",
+  "target": "70%+ win rate, ~100 bets/year",
+  "best_config": {
+    "name": "3+ agree + sharp, str\u22651.5, dog",
+    "total_bets": 608,
+    "bets_per_year": 152.0,
+    "win_rate": 0.6036,
+    "roi": -0.0209,
+    "pnl": -1271.78,
+    "season_stats": {
+      "2022": {
+        "bets": 148,
+        "wins": 83,
+        "wr": 0.5608108108108109,
+        "pnl": -1218.16,
+        "roi": -0.0823
+      },
+      "2023": {
+        "bets": 189,
+        "wins": 113,
+        "wr": 0.5978835978835979,
+        "pnl": -94.33,
+        "roi": -0.005
+      },
+      "2024": {
+        "bets": 158,
+        "wins": 92,
+        "wr": 0.5822784810126582,
+        "pnl": -1202.57,
+        "roi": -0.0761
+      },
+      "2025": {
+        "bets": 113,
+        "wins": 79,
+        "wr": 0.6991150442477876,
+        "pnl": 1243.28,
+        "roi": 0.11
+      }
+    }
+  },
+  "all_70_plus": [],
+  "grid_top10": [
+    {
+      "name": "3+ agree + sharp, str\u22651.5, dog",
+      "total_bets": 608,
+      "bets_per_yr": 152.0,
+      "win_rate": 0.6036,
+      "roi": -0.0209,
+      "pnl": -1271.78
+    },
+    {
+      "name": "3+ agree, str\u22652.0, dog only",
+      "total_bets": 618,
+      "bets_per_yr": 154.5,
+      "win_rate": 0.6019,
+      "roi": -0.021,
+      "pnl": -1298.02
+    },
+    {
+      "name": "3+ agree, str\u22651.5, dog only",
+      "total_bets": 837,
+      "bets_per_yr": 209.25,
+      "win_rate": 0.5986,
+      "roi": -0.0242,
+      "pnl": -2022.49
+    },
+    {
+      "name": "5+ agree, str\u22652.5",
+      "total_bets": 335,
+      "bets_per_yr": 83.75,
+      "win_rate": 0.4985,
+      "roi": 0.0104,
+      "pnl": 346.89
+    },
+    {
+      "name": "3+ agree + sharp + BP, str\u22652.0",
+      "total_bets": 641,
+      "bets_per_yr": 160.25,
+      "win_rate": 0.493,
+      "roi": -0.0188,
+      "pnl": -1207.35
+    },
+    {
+      "name": "3+ agree + sharp, str\u22652.5",
+      "total_bets": 931,
+      "bets_per_yr": 232.75,
+      "win_rate": 0.4919,
+      "roi": -0.0193,
+      "pnl": -1796.59
+    },
+    {
+      "name": "5+ agree, str\u22653.5",
+      "total_bets": 210,
+      "bets_per_yr": 52.5,
+      "win_rate": 0.4905,
+      "roi": -0.0187,
+      "pnl": -392.51
+    },
+    {
+      "name": "5+ agree, str\u22653.0",
+      "total_bets": 305,
+      "bets_per_yr": 76.25,
+      "win_rate": 0.4885,
+      "roi": -0.014,
+      "pnl": -426.61
+    },
+    {
+      "name": "2+ agree + sharp + BP, str\u22651.0",
+      "total_bets": 970,
+      "bets_per_yr": 242.5,
+      "win_rate": 0.4876,
+      "roi": -0.0346,
+      "pnl": -3356.3
+    },
+    {
+      "name": "4+ agree + sharp, str\u22652.0",
+      "total_bets": 833,
+      "bets_per_yr": 208.25,
+      "win_rate": 0.4874,
+      "roi": -0.0178,
+      "pnl": -1480.53
+    }
+  ],
+  "sample_bets": [
+    {
+      "season": 2022,
+      "date": "2022-04-07",
+      "home": "ARI",
+      "away": "SD",
+      "home_starter": "Madison Bumgarner",
+      "away_starter": "Yu Darvish",
+      "fav_team": "SD",
+      "fav_is_home": false,
+      "fav_implied": 0.58,
+      "bet_direction": "home",
+      "bet_side": "underdog",
+      "team_bet": "ARI",
+      "spread_used": 1.5,
+      "odds_used": -134,
+      "won": true,
+      "profit": 74.6268656716418,
+      "score": "4-2",
+      "n_signals": 3,
+      "total_strength": 2.53,
+      "signals_fired": {
+        "tto": 0.78,
+        "sharp": 0.75,
+        "lineup": 1.0
+      },
+      "signals_against": {
+        "bullpen": 0.55,
+        "park": 0.38
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-09",
+      "home": "TB",
+      "away": "BAL",
+      "home_starter": "Drew Rasmussen",
+      "away_starter": "Jordan Lyles",
+      "fav_team": "TB",
+      "fav_is_home": true,
+      "fav_implied": 0.692,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "BAL",
+      "spread_used": 1.5,
+      "odds_used": -106,
+      "won": false,
+      "profit": -100,
+      "score": "5-3",
+      "n_signals": 3,
+      "total_strength": 1.67,
+      "signals_fired": {
+        "tto": 0.38,
+        "sharp": 0.42,
+        "park": 0.87
+      },
+      "signals_against": {
+        "bullpen": 0.58
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-10",
+      "home": "TB",
+      "away": "BAL",
+      "home_starter": "Corey Kluber",
+      "away_starter": "Tyler Wells",
+      "fav_team": "TB",
+      "fav_is_home": true,
+      "fav_implied": 0.653,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "BAL",
+      "spread_used": 1.5,
+      "odds_used": -128,
+      "won": false,
+      "profit": -100,
+      "score": "8-0",
+      "n_signals": 3,
+      "total_strength": 2.13,
+      "signals_fired": {
+        "umpire": 0.72,
+        "sharp": 0.53,
+        "park": 0.87
+      },
+      "signals_against": {
+        "bullpen": 0.58
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-10",
+      "home": "CHC",
+      "away": "MIL",
+      "home_starter": "Marcus Stroman",
+      "away_starter": "Freddy Peralta",
+      "fav_team": "MIL",
+      "fav_is_home": false,
+      "fav_implied": 0.573,
+      "bet_direction": "home",
+      "bet_side": "underdog",
+      "team_bet": "CHC",
+      "spread_used": 1.5,
+      "odds_used": -162,
+      "won": true,
+      "profit": 61.72839506172839,
+      "score": "4-5",
+      "n_signals": 3,
+      "total_strength": 1.55,
+      "signals_fired": {
+        "umpire": 0.48,
+        "sharp": 0.44,
+        "park": 0.63
+      },
+      "signals_against": {
+        "fip": 0.77
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-12",
+      "home": "CIN",
+      "away": "CLE",
+      "home_starter": "Tyler Mahle",
+      "away_starter": "Shane Bieber",
+      "fav_team": "CLE",
+      "fav_is_home": false,
+      "fav_implied": 0.5,
+      "bet_direction": "home",
+      "bet_side": "underdog",
+      "team_bet": "CIN",
+      "spread_used": 1.5,
+      "odds_used": -192,
+      "won": false,
+      "profit": -100,
+      "score": "5-10",
+      "n_signals": 3,
+      "total_strength": 2.29,
+      "signals_fired": {
+        "fip": 0.55,
+        "sharp": 0.73,
+        "park": 1.0
+      },
+      "signals_against": {}
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-12",
+      "home": "STL",
+      "away": "KC",
+      "home_starter": "Dakota Hudson",
+      "away_starter": "Daniel Lynch IV",
+      "fav_team": "STL",
+      "fav_is_home": true,
+      "fav_implied": 0.632,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "KC",
+      "spread_used": 1.5,
+      "odds_used": -137,
+      "won": true,
+      "profit": 72.99270072992701,
+      "score": "6-5",
+      "n_signals": 3,
+      "total_strength": 2.25,
+      "signals_fired": {
+        "umpire": 0.43,
+        "sharp": 1.0,
+        "lineup": 0.82
+      },
+      "signals_against": {
+        "bullpen": 0.36
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-16",
+      "home": "COL",
+      "away": "CHC",
+      "home_starter": "Antonio Senzatela",
+      "away_starter": "Mark Leiter Jr.",
+      "fav_team": "COL",
+      "fav_is_home": true,
+      "fav_implied": 0.537,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "CHC",
+      "spread_used": 1.5,
+      "odds_used": -192,
+      "won": false,
+      "profit": -100,
+      "score": "9-6",
+      "n_signals": 3,
+      "total_strength": 2.21,
+      "signals_fired": {
+        "bullpen": 0.51,
+        "tto": 0.98,
+        "sharp": 0.72
+      },
+      "signals_against": {
+        "park": 1.0
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-20",
+      "home": "BOS",
+      "away": "TOR",
+      "home_starter": "Nick Pivetta",
+      "away_starter": "Jos\u00e9 Berr\u00edos",
+      "fav_team": "TOR",
+      "fav_is_home": false,
+      "fav_implied": 0.541,
+      "bet_direction": "home",
+      "bet_side": "underdog",
+      "team_bet": "BOS",
+      "spread_used": 1.5,
+      "odds_used": -186,
+      "won": false,
+      "profit": -100,
+      "score": "1-6",
+      "n_signals": 4,
+      "total_strength": 2.95,
+      "signals_fired": {
+        "fip": 0.57,
+        "tto": 0.38,
+        "sharp": 1.0,
+        "park": 1.0
+      },
+      "signals_against": {}
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-23",
+      "home": "DET",
+      "away": "COL",
+      "home_starter": "Tarik Skubal",
+      "away_starter": "Antonio Senzatela",
+      "fav_team": "COL",
+      "fav_is_home": false,
+      "fav_implied": 0.867,
+      "bet_direction": "home",
+      "bet_side": "underdog",
+      "team_bet": "DET",
+      "spread_used": 2.5,
+      "odds_used": 102,
+      "won": true,
+      "profit": 102.0,
+      "score": "13-0",
+      "n_signals": 3,
+      "total_strength": 2.37,
+      "signals_fired": {
+        "bullpen": 0.37,
+        "fip": 1.0,
+        "tto": 1.0
+      },
+      "signals_against": {
+        "sharp": 1.0,
+        "park": 0.5
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-24",
+      "home": "ATL",
+      "away": "MIA",
+      "home_starter": "Bryce Elder",
+      "away_starter": "Jes\u00fas Luzardo",
+      "fav_team": "ATL",
+      "fav_is_home": true,
+      "fav_implied": 0.576,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "MIA",
+      "spread_used": 1.5,
+      "odds_used": -172,
+      "won": true,
+      "profit": 58.139534883720934,
+      "score": "4-5",
+      "n_signals": 3,
+      "total_strength": 1.61,
+      "signals_fired": {
+        "fip": 0.83,
+        "sharp": 0.41,
+        "park": 0.38
+      },
+      "signals_against": {}
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-27",
+      "home": "TB",
+      "away": "SEA",
+      "home_starter": "Drew Rasmussen",
+      "away_starter": "Marco Gonzales",
+      "fav_team": "TB",
+      "fav_is_home": true,
+      "fav_implied": 0.593,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "SEA",
+      "spread_used": 1.5,
+      "odds_used": -176,
+      "won": true,
+      "profit": 56.81818181818182,
+      "score": "3-2",
+      "n_signals": 3,
+      "total_strength": 2.25,
+      "signals_fired": {
+        "tto": 0.38,
+        "park": 0.87,
+        "lineup": 1.0
+      },
+      "signals_against": {
+        "sharp": 0.52
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-04-30",
+      "home": "OAK",
+      "away": "CLE",
+      "home_starter": "Cole Irvin",
+      "away_starter": "Shane Bieber",
+      "fav_team": "CLE",
+      "fav_is_home": false,
+      "fav_implied": 0.606,
+      "bet_direction": "home",
+      "bet_side": "underdog",
+      "team_bet": "OAK",
+      "spread_used": 1.5,
+      "odds_used": -158,
+      "won": false,
+      "profit": -100,
+      "score": "1-3",
+      "n_signals": 3,
+      "total_strength": 2.16,
+      "signals_fired": {
+        "sharp": 0.54,
+        "park": 0.63,
+        "lineup": 1.0
+      },
+      "signals_against": {}
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-01",
+      "home": "MIA",
+      "away": "SEA",
+      "home_starter": "Sandy Alcantara",
+      "away_starter": "Logan Gilbert",
+      "fav_team": "MIA",
+      "fav_is_home": true,
+      "fav_implied": 0.569,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "SEA",
+      "spread_used": 1.5,
+      "odds_used": -210,
+      "won": true,
+      "profit": 47.61904761904761,
+      "score": "3-7",
+      "n_signals": 3,
+      "total_strength": 2.1,
+      "signals_fired": {
+        "fip": 0.47,
+        "park": 0.63,
+        "lineup": 1.0
+      },
+      "signals_against": {
+        "tto": 0.43,
+        "sharp": 0.5
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-02",
+      "home": "HOU",
+      "away": "SEA",
+      "home_starter": "Jake Odorizzi",
+      "away_starter": "Marco Gonzales",
+      "fav_team": "HOU",
+      "fav_is_home": true,
+      "fav_implied": 0.597,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "SEA",
+      "spread_used": 1.5,
+      "odds_used": -162,
+      "won": false,
+      "profit": -100,
+      "score": "3-0",
+      "n_signals": 3,
+      "total_strength": 2.1,
+      "signals_fired": {
+        "umpire": 0.72,
+        "park": 0.38,
+        "lineup": 1.0
+      },
+      "signals_against": {
+        "sharp": 0.9
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-03",
+      "home": "KC",
+      "away": "STL",
+      "home_starter": "Brad Keller",
+      "away_starter": "Dakota Hudson",
+      "fav_team": "STL",
+      "fav_is_home": false,
+      "fav_implied": 0.51,
+      "bet_direction": "home",
+      "bet_side": "underdog",
+      "team_bet": "KC",
+      "spread_used": 1.5,
+      "odds_used": -194,
+      "won": true,
+      "profit": 51.546391752577314,
+      "score": "7-1",
+      "n_signals": 4,
+      "total_strength": 3.09,
+      "signals_fired": {
+        "umpire": 1.0,
+        "sharp": 0.9,
+        "park": 0.38,
+        "lineup": 0.82
+      },
+      "signals_against": {
+        "bullpen": 0.36,
+        "pythag": 0.75
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-03",
+      "home": "HOU",
+      "away": "SEA",
+      "home_starter": "Cristian Javier",
+      "away_starter": "Chris Flexen",
+      "fav_team": "HOU",
+      "fav_is_home": true,
+      "fav_implied": 0.624,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "SEA",
+      "spread_used": 1.5,
+      "odds_used": -150,
+      "won": false,
+      "profit": -100,
+      "score": "4-0",
+      "n_signals": 3,
+      "total_strength": 1.99,
+      "signals_fired": {
+        "pythag": 0.62,
+        "park": 0.38,
+        "lineup": 1.0
+      },
+      "signals_against": {
+        "sharp": 0.61
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-07",
+      "home": "CHC",
+      "away": "LAD",
+      "home_starter": "Drew Smyly",
+      "away_starter": "Clayton Kershaw",
+      "fav_team": "LAD",
+      "fav_is_home": false,
+      "fav_implied": 0.658,
+      "bet_direction": "home",
+      "bet_side": "underdog",
+      "team_bet": "CHC",
+      "spread_used": 1.5,
+      "odds_used": -128,
+      "won": false,
+      "profit": -100,
+      "score": "0-7",
+      "n_signals": 3,
+      "total_strength": 2.13,
+      "signals_fired": {
+        "tto": 0.51,
+        "sharp": 1.0,
+        "park": 0.63
+      },
+      "signals_against": {
+        "pythag": 1.0,
+        "lineup": 0.72
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-07",
+      "home": "CHC",
+      "away": "LAD",
+      "home_starter": "Daniel Norris",
+      "away_starter": "Tyler Anderson",
+      "fav_team": "LAD",
+      "fav_is_home": false,
+      "fav_implied": 0.658,
+      "bet_direction": "home",
+      "bet_side": "underdog",
+      "team_bet": "CHC",
+      "spread_used": 1.5,
+      "odds_used": -128,
+      "won": false,
+      "profit": -100,
+      "score": "2-6",
+      "n_signals": 3,
+      "total_strength": 2.07,
+      "signals_fired": {
+        "tto": 0.45,
+        "sharp": 1.0,
+        "park": 0.63
+      },
+      "signals_against": {
+        "pythag": 1.0,
+        "lineup": 0.72
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-08",
+      "home": "MIN",
+      "away": "OAK",
+      "home_starter": "Chris Paddack",
+      "away_starter": "Daulton Jefferies",
+      "fav_team": "MIN",
+      "fav_is_home": true,
+      "fav_implied": 0.618,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "OAK",
+      "spread_used": 1.5,
+      "odds_used": -162,
+      "won": true,
+      "profit": 61.72839506172839,
+      "score": "4-3",
+      "n_signals": 4,
+      "total_strength": 3.22,
+      "signals_fired": {
+        "umpire": 1.0,
+        "tto": 0.36,
+        "sharp": 0.86,
+        "lineup": 1.0
+      },
+      "signals_against": {
+        "pythag": 0.96
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-08",
+      "home": "ATL",
+      "away": "MIL",
+      "home_starter": "Charlie Morton",
+      "away_starter": "Aaron Ashby",
+      "fav_team": "ATL",
+      "fav_is_home": true,
+      "fav_implied": 0.627,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "MIL",
+      "spread_used": 1.5,
+      "odds_used": -170,
+      "won": false,
+      "profit": -100,
+      "score": "9-2",
+      "n_signals": 3,
+      "total_strength": 1.9,
+      "signals_fired": {
+        "pythag": 1.0,
+        "park": 0.38,
+        "lineup": 0.52
+      },
+      "signals_against": {
+        "sharp": 1.0
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-09",
+      "home": "DET",
+      "away": "OAK",
+      "home_starter": "Michael Pineda",
+      "away_starter": "Paul Blackburn",
+      "fav_team": "DET",
+      "fav_is_home": true,
+      "fav_implied": 0.554,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "OAK",
+      "spread_used": 1.5,
+      "odds_used": -205,
+      "won": true,
+      "profit": 48.78048780487805,
+      "score": "0-2",
+      "n_signals": 4,
+      "total_strength": 2.6,
+      "signals_fired": {
+        "umpire": 0.54,
+        "sharp": 0.57,
+        "park": 0.5,
+        "lineup": 1.0
+      },
+      "signals_against": {}
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-11",
+      "home": "DET",
+      "away": "OAK",
+      "home_starter": "Joey Wentz",
+      "away_starter": "Zach Logue",
+      "fav_team": "DET",
+      "fav_is_home": true,
+      "fav_implied": 0.576,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "OAK",
+      "spread_used": 1.5,
+      "odds_used": -184,
+      "won": true,
+      "profit": 54.347826086956516,
+      "score": "0-9",
+      "n_signals": 3,
+      "total_strength": 2.5,
+      "signals_fired": {
+        "tto": 1.0,
+        "park": 0.5,
+        "lineup": 1.0
+      },
+      "signals_against": {
+        "sharp": 0.66
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-12",
+      "home": "LAD",
+      "away": "PHI",
+      "home_starter": "Tyler Anderson",
+      "away_starter": "Zack Wheeler",
+      "fav_team": "LAD",
+      "fav_is_home": true,
+      "fav_implied": 0.609,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "PHI",
+      "spread_used": 1.5,
+      "odds_used": -164,
+      "won": true,
+      "profit": 60.97560975609756,
+      "score": "7-9",
+      "n_signals": 3,
+      "total_strength": 2.86,
+      "signals_fired": {
+        "umpire": 1.0,
+        "fip": 1.0,
+        "tto": 0.86
+      },
+      "signals_against": {
+        "bullpen": 0.54,
+        "pythag": 1.0,
+        "sharp": 0.54,
+        "lineup": 0.58
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-14",
+      "home": "MIA",
+      "away": "MIL",
+      "home_starter": "Trevor Rogers",
+      "away_starter": "Eric Lauer",
+      "fav_team": "MIL",
+      "fav_is_home": false,
+      "fav_implied": 0.524,
+      "bet_direction": "home",
+      "bet_side": "underdog",
+      "team_bet": "MIA",
+      "spread_used": 1.5,
+      "odds_used": -230,
+      "won": true,
+      "profit": 43.47826086956522,
+      "score": "9-3",
+      "n_signals": 3,
+      "total_strength": 2.5,
+      "signals_fired": {
+        "fip": 0.52,
+        "tto": 1.0,
+        "sharp": 0.98
+      },
+      "signals_against": {
+        "pythag": 0.54,
+        "park": 0.63,
+        "lineup": 0.66
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-14",
+      "home": "NYM",
+      "away": "SEA",
+      "home_starter": "Chris Bassitt",
+      "away_starter": "George Kirby",
+      "fav_team": "NYM",
+      "fav_is_home": true,
+      "fav_implied": 0.609,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "SEA",
+      "spread_used": 1.5,
+      "odds_used": -176,
+      "won": true,
+      "profit": 56.81818181818182,
+      "score": "5-4",
+      "n_signals": 4,
+      "total_strength": 1.81,
+      "signals_fired": {
+        "fip": 0.32,
+        "sharp": 0.44,
+        "park": 0.38,
+        "lineup": 0.67
+      },
+      "signals_against": {
+        "pythag": 0.91,
+        "umpire": 1.0
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-15",
+      "home": "NYM",
+      "away": "SEA",
+      "home_starter": "Carlos Carrasco",
+      "away_starter": "Robbie Ray",
+      "fav_team": "NYM",
+      "fav_is_home": true,
+      "fav_implied": 0.603,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "SEA",
+      "spread_used": 1.5,
+      "odds_used": -192,
+      "won": true,
+      "profit": 52.083333333333336,
+      "score": "7-8",
+      "n_signals": 3,
+      "total_strength": 1.75,
+      "signals_fired": {
+        "fip": 0.71,
+        "park": 0.38,
+        "lineup": 0.67
+      },
+      "signals_against": {
+        "pythag": 0.93,
+        "sharp": 0.54
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-15",
+      "home": "PIT",
+      "away": "CIN",
+      "home_starter": "Jose Quintana",
+      "away_starter": "Hunter Greene",
+      "fav_team": "PIT",
+      "fav_is_home": true,
+      "fav_implied": 0.643,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "CIN",
+      "spread_used": 1.5,
+      "odds_used": -156,
+      "won": true,
+      "profit": 64.1025641025641,
+      "score": "1-0",
+      "n_signals": 3,
+      "total_strength": 1.64,
+      "signals_fired": {
+        "bullpen": 0.4,
+        "pythag": 0.47,
+        "fip": 0.77
+      },
+      "signals_against": {
+        "sharp": 1.0
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-17",
+      "home": "OAK",
+      "away": "MIN",
+      "home_starter": "James Kaprielian",
+      "away_starter": "Dylan Bundy",
+      "fav_team": "MIN",
+      "fav_is_home": false,
+      "fav_implied": 0.519,
+      "bet_direction": "home",
+      "bet_side": "underdog",
+      "team_bet": "OAK",
+      "spread_used": 1.5,
+      "odds_used": -200,
+      "won": true,
+      "profit": 50.0,
+      "score": "5-2",
+      "n_signals": 3,
+      "total_strength": 2.37,
+      "signals_fired": {
+        "sharp": 0.75,
+        "park": 0.63,
+        "lineup": 1.0
+      },
+      "signals_against": {
+        "pythag": 0.58
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-17",
+      "home": "LAD",
+      "away": "ARI",
+      "home_starter": "Tyler Anderson",
+      "away_starter": "Merrill Kelly",
+      "fav_team": "LAD",
+      "fav_is_home": true,
+      "fav_implied": 0.667,
+      "bet_direction": "away",
+      "bet_side": "underdog",
+      "team_bet": "ARI",
+      "spread_used": 1.5,
+      "odds_used": -118,
+      "won": false,
+      "profit": -100,
+      "score": "12-3",
+      "n_signals": 3,
+      "total_strength": 2.18,
+      "signals_fired": {
+        "fip": 0.71,
+        "tto": 0.55,
+        "sharp": 0.92
+      },
+      "signals_against": {
+        "bullpen": 0.78,
+        "pythag": 1.0,
+        "umpire": 0.62
+      }
+    },
+    {
+      "season": 2022,
+      "date": "2022-05-19",
+      "home": "PHI",
+      "away": "SD",
+      "home_starter": "Kyle Gibson",
+      "away_starter": "Yu Darvish",
+      "fav_team": "SD",
+      "fav_is_home": false,
+      "fav_implied": 0.545,
+      "bet_direction": "home",
+      "bet_side": "underdog",
+      "team_bet": "PHI",
+      "spread_used": 1.5,
+      "odds_used": -194,
+      "won": false,
+      "profit": -100,
+      "score": "0-2",
+      "n_signals": 4,
+      "total_strength": 3.15,
+      "signals_fired": {
+        "umpire": 1.0,
+        "tto": 0.78,
+        "park": 0.63,
+        "lineup": 0.74
+      },
+      "signals_against": {
+        "sharp": 1.0
+      }
+    }
+  ]
+}
